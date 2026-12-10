@@ -65,7 +65,7 @@ export default function VerticalMapSection() {
 
   // Load Google Maps
   const { isLoaded } = useLoadScript({
-    googleMapsApiKey: 'YOUR_GOOGLE_MAPS_API_KEY', // ← Add your API key here
+    googleMapsApiKey: process.env.NEXT_PUBLIC_GOOGLE_MAPS_API_KEY || '',
   });
 
   if (!isLoaded) return <p>Loading Map...</p>;
