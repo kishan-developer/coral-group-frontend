@@ -84,33 +84,33 @@ const App = () => {
 
   const departmentTeams: Record<string, any[]> = {
     "Director": [
-      { name: "Mr. Anas Ansari", role: "Managing Director", icon: HeartHandshake, code: "CG-100", joiningDate: "Jan 2018", dob: "15/05/1985", division: "Corporate", vertical: "Coral-Green", image: "/Founders/anas_sir.jpg" },
-      { name: "Mr. Khalid Ansari", role: "Chairman & Founder", icon: HeartHandshake, code: "CG-001", joiningDate: "Jan 2010", dob: "01/01/1965", division: "Corporate", vertical: "Corporate", image: "/Founders/khalid_sir.jpg" },
-      { name: "Mrs. Aisha Ansari", role: "Director", icon: HeartHandshake, code: "CG-102", joiningDate: "Mar 2018", dob: "12/08/1988", division: "Corporate", vertical: "Coral-RealEstate", image: "/Founders/aisha_ansari.jpg" },
-      { name: "Mrs. Rumana Ansari", role: "Director", icon: HeartHandshake, code: "CG-103", joiningDate: "Jun 2018", dob: "22/11/1990", division: "Corporate", vertical: "Coral-Designs", image: "/Founders/rumana_ansari.jpg" },
-      { name: "Mr. Aamir Ansari", role: "Director", icon: HeartHandshake, code: "CG-104", joiningDate: "Jan 2020", dob: "05/02/1995", division: "Corporate", vertical: "Coral-Tech", image: "/Founders/aamir_sir.jpg" }
+      { name: "Mr. Anas Ansari", role: "Managing Director", icon: HeartHandshake, code: "CG-100", division: "Corporate", vertical: "Coral-Green", image: "/Founders/anas_sir.jpg" },
+      { name: "Mr. Khalid Ansari", role: "Chairman & Founder", icon: HeartHandshake, code: "CG-001", division: "Corporate", vertical: "Corporate", image: "/Founders/khalid_sir.jpg" },
+      { name: "Mrs. Aisha Ansari", role: "Director", icon: HeartHandshake, code: "CG-102", division: "Corporate", vertical: "Coral-RealEstate", image: "/Founders/aisha_ansari.jpg" },
+      { name: "Mrs. Rumana Ansari", role: "Director", icon: HeartHandshake, code: "CG-103", division: "Corporate", vertical: "Coral-Designs", image: "/Founders/rumana_ansari.jpg" },
+      { name: "Mr. Aamir Ansari", role: "Director", icon: HeartHandshake, code: "CG-104", division: "Corporate", vertical: "Coral-Tech", image: "/Founders/aamir_sir.jpg" }
     ],
     "HR": [
-      { name: "Mr. Manish Sharma", role: "HR Manager / Admin", icon: HeartHandshake, code: "CG-0037", joiningDate: "01/01/2019", dob: "10/10/1982", division: "Human Resources" },
+      { name: "Mr. Manish Sharma", role: "VP Admin", icon: HeartHandshake, code: "CG-0037", joiningDate: "01/01/2019", division: "Human Resources" },
     ],
     "Finance": [
-      { name: "Mr. Rakesh Srivastava", role: "Accounts Department", icon: BarChart3, code: "CG-0013", joiningDate: "01/04/2004", dob: "25/12/1978", division: "Finance" },
+      { name: "Mr. Rakesh Srivastava", role: "Accounts Department", icon: BarChart3, code: "CG-0013", joiningDate: "Apr 2004", division: "Finance" },
     ],
-    "Operations": [ 
-      { name: "Shahil Khan", role: "Head of Operations", icon: Zap, code: "CG-0039", joiningDate: "01/01/2019", dob: "14/03/1992", division: "Operations" },
-      { name: "Ankit Vishwakarma", role: "Logistics Manager", icon: Zap, code: "CG-0040", joiningDate: "01/01/2019", dob: "20/06/1994", division: "Logistics" },
-      { name: "Mubarak Ali", role: "Site Supervisor", icon: Zap, code: "CG-403", joiningDate: "Aug 2021", dob: "05/09/1990", division: "Site Management" },
-      { name: "Avadhesh Singh", role: "Site Supervisor", icon: Zap, code: "CG-404", joiningDate: "Sep 2021", dob: "12/12/1988", division: "Site Management" }
+    "Operations": [
+      { name: "Shahil Khan", role: "Head of Operations", icon: Zap, code: "CG-0039", joiningDate: "Jan 2019", division: "Operations" },
+      { name: "Ankit Vishwakarma", role: "Logistics Manager", icon: Zap, code: "CG-0040", joiningDate: "Jan 2019", division: "Logistics" },
+      { name: "Mubarak Ali", role: "Site Supervisor", icon: Zap, code: "CG-403", joiningDate: "Aug 2021", division: "Site Management" },
+      { name: "Avadhesh Singh", role: "Site Supervisor", icon: Zap, code: "CG-404", joiningDate: "Sep 2021", division: "Site Management" }
     ],
     "Social Media & Marketing": [
-      { name: "Aarti Verma", role: "Social Media Manager", icon: Cpu, code: "CG-501", joiningDate: "Oct 2021", dob: "03/04/1996", division: "Marketing", image: "/team/aarti.png" },
+      { name: "Aarti Verma", role: "Social Media Manager", icon: Cpu, code: "CG-501", joiningDate: "Oct 2021", division: "Marketing", image: "/team/aarti.png" },
     ],
     "IT": [
-      { name: "Kishan Kumar Rai", role: "IT Incharge", icon: Globe, code: "CG-0117", joiningDate: "Jan 2024", dob: "12/01/1998", division: "Information Technology" },
+      { name: "Kishan Kumar Rai", role: "IT Incharge", icon: Globe, code: "CG-0117", joiningDate: "Jan 2024", division: "Information Technology" },
     ]
   };
 
-  const cultureImages = [ 
+  const cultureImages = [
     {
       url: "/Office/AMN_5716.jpg",
       title: "Collaborative Design Sessions",
@@ -258,7 +258,7 @@ const App = () => {
 
                   {/* Black background overlay on hover */}
                   {/* 30% black normally, 50% on hover */}
-<div className="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors duration-500" />
+                  <div className="absolute inset-0 bg-black/30 group-hover:bg-black/50 transition-colors duration-500" />
 
                   {/* Bottom gradient */}
                   <div className="absolute inset-0 bg-gradient-to-t from-black via-black/20 to-transparent opacity-80" />
@@ -431,13 +431,9 @@ const App = () => {
 
                       {/* Detailed Info Grid */}
                       <div className="grid grid-cols-2 gap-y-4 gap-x-6 border-t border-gray-800/50 pt-6 mt-auto">
-                        <div>
+                        <div className="col-span-2">
                           <p className="text-[10px] text-gray-600 uppercase tracking-widest mb-1.5 font-bold">Joining Date</p>
                           <p className="text-[11px] font-medium text-gray-300">{member.joiningDate}</p>
-                        </div>
-                        <div>
-                          <p className="text-[10px] text-gray-600 uppercase tracking-widest mb-1.5 font-bold">Birth Date</p>
-                          <p className="text-[11px] font-medium text-gray-300">{member.dob}</p>
                         </div>
                         <div className="col-span-2">
                           <p className="text-[10px] text-gray-600 uppercase tracking-widest mb-1.5 font-bold">Division </p>
