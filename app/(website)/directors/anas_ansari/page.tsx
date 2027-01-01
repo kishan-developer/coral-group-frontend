@@ -158,7 +158,7 @@ export default function page() {
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-3xl">
             <div className="w-16 h-1 bg-[#94cb3d] mb-8"></div>
-            <h1 className="text-7xl md:text-9xl font-black mb-4 leading-none tracking-tighter">
+            <h1 className="text-4xl sm:text-6xl md:text-8xl lg:text-9xl font-black mb-4 leading-none tracking-tighter">
               ANAS <br />
               <span className="text-[#94cb3d]">Ansari</span>
             </h1>
@@ -305,7 +305,7 @@ export default function page() {
           <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
             <div>
               <Heart className="text-[#94cb3d] mb-8" size={48} />
-              <h2 className="text-5xl md:text-7xl font-black mb-8 italic uppercase leading-none">Empowering <span className="text-[#94cb3d]">Minds</span></h2>
+              <h2 className="text-3xl sm:text-5xl md:text-7xl font-black mb-8 italic uppercase leading-none">Empowering <span className="text-[#94cb3d]">Minds</span></h2>
               <p className="text-2xl text-gray-400 italic mb-10 leading-relaxed">
                 "True leadership is not just about building structures,
                 but about shaping the people who will define tomorrow."
@@ -383,7 +383,7 @@ export default function page() {
         <div className="bg-[#94cb3d] rounded-[3rem] p-12 md:p-24 text-black flex flex-col lg:flex-row items-center justify-between gap-12 relative overflow-hidden">
           <div className="absolute top-0 left-0 w-64 h-64 bg-black/5 rounded-full -ml-32 -mt-32"></div>
           <div>
-            <h2 className="text-5xl md:text-7xl font-black mb-6 leading-none">
+            <h2 className="text-3xl sm:text-5xl md:text-7xl font-black mb-6 leading-none">
               CONNECT WITH THE MD.
             </h2>
             <p className="text-xl font-bold opacity-80 max-w-lg italic font-serif">

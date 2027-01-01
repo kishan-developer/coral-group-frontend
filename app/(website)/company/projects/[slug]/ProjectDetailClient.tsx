@@ -172,7 +172,7 @@ const ProjectDetailClient: React.FC<ProjectDetailClientProps> = ({ project }) =>
             </nav>
 
             {/* MOBILE NAVIGATOR */}
-            <nav className="fixed top-20 inset-x-0 z-40 xl:hidden bg-black/60 backdrop-blur-xl border-b border-white/5 flex overflow-x-auto no-scrollbar py-4 px-6 gap-6">
+            <nav className="fixed top-[68px] md:top-[140px] inset-x-0 z-40 xl:hidden bg-black/80 backdrop-blur-xl border-b border-white/5 flex overflow-x-auto no-scrollbar py-3 px-4 sm:px-6 gap-5">
                 {sections.map((s) => (
                     <button
                         key={s.id}
@@ -213,7 +213,7 @@ const ProjectDetailClient: React.FC<ProjectDetailClientProps> = ({ project }) =>
                             </Link>
 
 
-                            <h1 className="text-2xl md:text-7xl lg:text-8xl font-black uppercase mb-4 leading-none tracking-tighter">
+                            <h1 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black uppercase mb-4 leading-none tracking-tighter break-words">
                                 {project.title}
                             </h1>
                             {/* <p className="text-xl md:text-2xl text-gray-300 font-medium mb-6">

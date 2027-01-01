@@ -197,7 +197,7 @@ const App = () => {
             />
 
             {/* 1. Hero / Introduction Section */}
-            <header className="relative h-[90vh] flex items-center overflow-hidden">
+            <header className="relative min-h-[70vh] md:h-[90vh] max-h-[1050px] flex items-center overflow-hidden pt-24 pb-12 md:py-0">
                 <div className="absolute inset-0 z-0">
                     <img
                         src="/Office/AMN_4991.jpeg"
@@ -207,18 +207,18 @@ const App = () => {
                     <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent"></div>
                 </div>
 
-                <div className="container mx-auto px-6 relative z-10">
-                    <div className="flex items-center gap-6 mb-4">
-                        <div className="w-1 h-24 bg-[#94cb3d]"></div>
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 w-full">
+                    <div className="flex items-center gap-4 sm:gap-6 mb-4">
+                        <div className="w-1 h-16 sm:h-24 bg-[#94cb3d] flex-shrink-0"></div>
                         <div>
-                            <p className="text-[#94cb3d] font-bold tracking-[0.3em] uppercase text-sm mb-2">Coral-Group</p>
-                            <h1 className="text-6xl md:text-7xl font-black mb-4 leading-none uppercase">
+                            <p className="text-[#94cb3d] font-bold tracking-[0.2em] sm:tracking-[0.3em] uppercase text-xs sm:text-sm mb-2">Coral-Group</p>
+                            <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-4 leading-none uppercase">
                                 About <br />
                                 <span className='text-[#94cb3d]'>Us</span>
                             </h1>
                         </div>
                     </div>
-                    <p className="max-w-2xl text-gray-300 text-xl leading-relaxed ml-10">
+                    <p className="max-w-2xl text-gray-300 text-base sm:text-xl leading-relaxed ml-0 sm:ml-10">
                         Founded in the heart of Taj State, Coral Group is a diversified conglomerate with heritage roots in Banarasi Saree, Carpets, and Global Trade—now shaping the skylines and lifestyles of tomorrow.
                     </p>
                 </div>
@@ -233,10 +233,10 @@ const App = () => {
             </div>
 
             {/* 5. Our Journey / History */}
-            <section id="journey" ref={journeyRef} className=" md:py-24  container mx-auto px-6 bg-[#1e1e1e]">
-                <div className="text-center mb-16">
-                    <h2 className="text-4xl font-serif font-medium mb-4">OUR JOURNEY</h2>
-                    <p className="max-w-2xl mx-auto text-gray-500 text-lg leading-relaxed">
+            <section id="journey" ref={journeyRef} className="py-14 md:py-24 max-w-7xl mx-auto px-4 sm:px-6 bg-[#1e1e1e]">
+                <div className="text-center mb-12 md:mb-16">
+                    <h2 className="text-3xl sm:text-4xl font-serif font-medium mb-4">OUR JOURNEY</h2>
+                    <p className="max-w-2xl mx-auto text-gray-500 text-sm sm:text-lg leading-relaxed">
                         From our humble beginnings to becoming a global force, explore the milestones that defined our heritage of excellence and innovation.
                     </p>
                 </div>
@@ -250,16 +250,16 @@ const App = () => {
                         style={{ scaleY }}
                     />
 
-                    <div className="space-y-12">
+                    <div className="space-y-8 md:space-y-12">
                         {milestones.map((m, idx) => (
-                            <div key={idx} className={`relative flex flex-col md:flex-row items-center gap-8 ${idx % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
+                            <div key={idx} className={`relative flex flex-col md:flex-row items-center gap-4 md:gap-8 ${idx % 2 !== 0 ? 'md:flex-row-reverse' : ''}`}>
                                 <div className="hidden md:flex absolute left-1/2 -translate-x-1/2 w-4 h-4 rounded-full bg-[#94cb3d] shadow-[0_0_15px_#94cb3d] z-10"></div>
-                                <div className="w-full md:w-1/2 text-center md:text-right px-8">
-                                    <span className={`text-[#94cb3d] font-black text-4xl mb-2 block ${idx % 2 !== 0 ? 'md:text-left' : ''}`}>{m.year}</span>
-                                    <h6 className={`text-xl font-bold mb-2 ${idx % 2 !== 0 ? 'md:text-left' : ''}`}>{m.title}</h6>
+                                <div className="w-full md:w-1/2 text-center md:text-right px-2 sm:px-6 md:px-8">
+                                    <span className={`text-[#94cb3d] font-black text-3xl sm:text-4xl mb-2 block ${idx % 2 !== 0 ? 'md:text-left' : ''}`}>{m.year}</span>
+                                    <h6 className={`text-lg sm:text-xl font-bold mb-2 ${idx % 2 !== 0 ? 'md:text-left' : ''}`}>{m.title}</h6>
                                     <p className={`text-gray-500 text-sm ${idx % 2 !== 0 ? 'md:text-left' : ''}`}>{m.desc}</p>
                                 </div>
-                                <div className="w-full md:w-1/2"></div>
+                                <div className="hidden md:block md:w-1/2"></div>
                             </div>
                         ))}
                     </div>
@@ -424,29 +424,29 @@ const App = () => {
             </section>
 
             {/* 8. CSR & Commitment */}
-            <section id="csr" className="py-24 bg-[#1e1e1e]">
-                <div className="container mx-auto px-6 grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
+            <section id="csr" className="py-14 md:py-24 bg-[#1e1e1e]">
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-20 items-center">
                     <div>
                         <div className="inline-flex items-center gap-2 mb-6 text-[#94cb3d]">
-                            <Heart className="w-8 h-8" />
-                            <span className="font-bold tracking-widest uppercase text-sm">Coral Foundation</span>
+                            <Heart className="w-7 h-7 sm:w-8 sm:h-8" />
+                            <span className="font-bold tracking-widest uppercase text-xs sm:text-sm">Coral Foundation</span>
                         </div>
-                        <h2 className="text-4xl font-serif font-medium mb-8 leading-tight uppercase">Giving Back to the Community</h2>
-                        <p className="text-gray-400 text-lg mb-8 italic">
+                        <h2 className="text-3xl sm:text-4xl font-serif font-medium mb-6 sm:mb-8 leading-tight uppercase">Giving Back to the Community</h2>
+                        <p className="text-gray-400 text-base sm:text-lg mb-8 italic">
                             "We believe that true success is measured by the positive impact we leave on the communities we serve through the Coral Foundation."
                         </p>
-                        <div className="space-y-6">
+                        <div className="space-y-5">
                             <div className="flex items-center gap-4">
-                                <div className="w-10 h-10 bg-[#94cb3d]/10 rounded-full flex items-center justify-center text-[#94cb3d] font-bold">01</div>
-                                <p className="text-gray-300">Free Medical Camps in Underserved Regions</p>
+                                <div className="w-10 h-10 flex-shrink-0 bg-[#94cb3d]/10 rounded-full flex items-center justify-center text-[#94cb3d] font-bold">01</div>
+                                <p className="text-gray-300 text-sm sm:text-base">Free Medical Camps in Underserved Regions</p>
                             </div>
                             <div className="flex items-center gap-4">
-                                <div className="w-10 h-10 bg-[#94cb3d]/10 rounded-full flex items-center justify-center text-[#94cb3d] font-bold">02</div>
-                                <p className="text-gray-300">Regular Nutritious Food Donation Drives</p>
+                                <div className="w-10 h-10 flex-shrink-0 bg-[#94cb3d]/10 rounded-full flex items-center justify-center text-[#94cb3d] font-bold">02</div>
+                                <p className="text-gray-300 text-sm sm:text-base">Regular Nutritious Food Donation Drives</p>
                             </div>
                             <div className="flex items-center gap-4">
-                                <div className="w-10 h-10 bg-[#94cb3d]/10 rounded-full flex items-center justify-center text-[#94cb3d] font-bold">03</div>
-                                <p className="text-gray-300">Transforming local schools for better education</p>
+                                <div className="w-10 h-10 flex-shrink-0 bg-[#94cb3d]/10 rounded-full flex items-center justify-center text-[#94cb3d] font-bold">03</div>
+                                <p className="text-gray-300 text-sm sm:text-base">Transforming local schools for better education</p>
                             </div>
                         </div>
                     </div>
@@ -499,38 +499,38 @@ const App = () => {
                 </div>
             </section> */}
 
-            <section className="py-20 hidden md:block md:py-32 container mx-auto px-2 md:px-6">
-                <div className="bg-[#94cb3d] rounded-[2rem] md:rounded-[3rem] p-4 md:p-16 lg:p-20 text-black relative overflow-hidden">
+            <section className="py-14 md:py-28 max-w-7xl mx-auto px-4 sm:px-6">
+                <div className="bg-[#94cb3d] rounded-[1.5rem] md:rounded-[3rem] p-6 sm:p-10 md:p-16 lg:p-20 text-black relative overflow-hidden">
 
                     {/* Decorative Background Elements */}
                     <div className="absolute top-0 right-0 w-64 h-64 bg-black/5 rounded-full -mr-32 -mt-32"></div>
                     <div className="absolute bottom-0 left-0 w-48 h-48 bg-black/5 rounded-full -ml-24 -mb-24"></div>
 
-                    <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                    <div className="relative z-10 grid grid-cols-1 lg:grid-cols-12 gap-8 lg:gap-12 items-center">
 
                         {/* Main Content & Buttons */}
-                        <div className="lg:col-span-7 space-y-8">
+                        <div className="lg:col-span-7 space-y-6 md:space-y-8">
                             <div>
-                                <h2 className="text-4xl md:text-6xl font-black leading-tight mb-6 uppercase">
+                                <h2 className="text-2xl sm:text-4xl md:text-6xl font-black leading-tight mb-4 md:mb-6 uppercase">
                                     BUILDING TRUST. <span className="underline decoration-black/20">CREATING LEGACIES.</span>
 
 
                                 </h2>
-                                <p className="text-lg md:text-xl font-medium opacity-80 max-w-xl">
+                                <p className="text-sm sm:text-lg md:text-xl font-medium opacity-80 max-w-xl">
                                     From landmark real estate developments to hospitality, fashion, and social initiatives, Coral Group builds meaningful experiences that create lasting value.
                                 </p>
                             </div>
 
                             <div className="flex flex-col sm:flex-row gap-4">
 
-                                <a href="/contact" className="bg-transparent border-2 border-black text-black px-8 py-4 rounded-full font-black text-lg hover:bg-black hover:text-[#94cb3d] transition-all">
+                                <a href="/contact" className="text-center bg-transparent border-2 border-black text-black px-6 sm:px-8 py-3.5 sm:py-4 rounded-full font-black text-sm sm:text-lg hover:bg-black hover:text-[#94cb3d] transition-all">
                                     CONNECT WITH CORAL GROUP
                                 </a>
                             </div>
                         </div>
 
                         {/* Pointers Section */}
-                        <div className="lg:col-span-5 bg-black/5 p-8 md:p-10 rounded-[2rem] backdrop-blur-sm border border-black/10">
+                        <div className="lg:col-span-5 bg-black/5 p-5 sm:p-8 md:p-10 rounded-[1.5rem] md:rounded-[2rem] backdrop-blur-sm border border-black/10">
                             <h4 className="text-2xl font-black mb-8 uppercase italic border-b border-black/20 pb-4">WHY CHOOSE CORAL GROUP?</h4>
 
                             <div className="space-y-6">

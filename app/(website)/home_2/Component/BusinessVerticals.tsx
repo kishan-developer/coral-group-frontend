@@ -36,7 +36,7 @@ const verticals: Vertical[] = [
   },
   {
     id: "02",
-    title: "Coral Fashion Emporio Pvt. Ltd.e",
+    title: "Coral Fashion Emporio Pvt. Ltd.",
     description:
       "CoralFashion Emporio Pvt. Ltd. carries forward a rich legacy of over 165 years in the textile industry, rooted in the timeless heritage of Varanasi. ",
     icon: <Landmark size={26} />,
@@ -137,33 +137,33 @@ export default function BusinessVerticals(){
         viewport={{ once: true }}
       >
         {/* HEADER */}
-        <motion.div variants={card} className="text-center mb-24">
+        <motion.div variants={card} className="text-center mb-12 md:mb-20">
           <p className="text-xs tracking-[0.35em] uppercase text-[#94cb3d] mb-4">
             Our Business Verticals
           </p>
 
-          <h2 className="text-4xl md:text-5xl font-serif font-medium mb-6">
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium mb-6">
             Diversified <span className="text-[#94cb3d]">Excellence</span>
           </h2>
 
-          <p className="text-white/60 max-w-2xl mx-auto">
+          <p className="text-white/60 max-w-2xl mx-auto text-sm sm:text-base">
             A multi-faceted conglomerate with expertise across industries
           </p>
 
-          <div className="mt-10 mx-auto w-12 h-[1px] bg-[#94cb3d]" />
+          <div className="mt-8 md:mt-10 mx-auto w-12 h-[1px] bg-[#94cb3d]" />
         </motion.div>
 
         {/* CARDS */}
         <motion.div
           variants={container}
-          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8"
+          className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8"
         >
           {verticals.map((item) => (
             <motion.div
               key={item.id}
               variants={card}
               whileHover={{ y: -12 }}
-              className="group relative bg-[#0f0f0f] border border-white/10 p-8 transition-all duration-500 hover:border-[#94cb3d]/40"
+              className="group relative bg-[#0f0f0f] border border-white/10 p-5 sm:p-8 transition-all duration-500 hover:border-[#94cb3d]/40"
             >
               {/* FEATURED BADGE */}
               {item.featured && (

@@ -61,16 +61,16 @@ const MainBoardOfDirector = () => {
                 viewport={{ once: true }}
             >
                 {/* ================= HEADER ================= */}
-                <motion.div variants={cardVariants} className="text-center mb-24">
+                <motion.div variants={cardVariants} className="text-center mb-12 md:mb-24">
                     <p className="text-xs tracking-[0.4em] uppercase text-[#94cb3d] mb-4">
                         Leadership
                     </p>
 
-                    <h2 className="text-4xl md:text-5xl font-serif mb-6">
+                    <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif mb-6">
                         Board of <span className="text-[#94cb3d]">Directors</span>
                     </h2>
 
-                    <p className="text-white/60 max-w-2xl mx-auto">
+                    <p className="text-white/60 max-w-2xl mx-auto text-sm sm:text-base">
                         Experienced leadership shaping Coral Group’s vision, strategy, and long-term growth.
                     </p>
 
@@ -80,13 +80,13 @@ const MainBoardOfDirector = () => {
                 {/* ================= MANAGING DIRECTOR – LUXURY ================= */}
                 <motion.section
                     variants={containerVariants}
-                    className="relative mb-40"
+                    className="relative mb-16 md:mb-32"
                 >
 
                     {/* CONTENT */}
                     <motion.div
                         variants={cardVariants}
-                        className="grid grid-cols-1 lg:grid-cols-2 gap-24 items-center"
+                        className="grid grid-cols-1 lg:grid-cols-2 gap-10 lg:gap-24 items-center"
                     >
                         {/* LEFT – IMAGE */}
                         <div className="relative">
@@ -102,9 +102,9 @@ const MainBoardOfDirector = () => {
                         {/* RIGHT – TEXT */}
                         <div className="relative">
                             {/* Accent line */}
-                            <div className="absolute -left-6 top-2 h-24 w-[2px] bg-[#94cb3d]" />
+                            <div className="hidden lg:block absolute -left-6 top-2 h-24 w-[2px] bg-[#94cb3d]" />
 
-                            <h4 className="text-3xl md:text-4xl lg:text-5xl font-serif leading-tight mb-8">
+                            <h4 className="text-2xl sm:text-3xl md:text-4xl lg:text-5xl font-serif leading-tight mb-6 md:mb-8">
                                 Leadership that defines
                                 <br />
                                 <span className="text-white/70">

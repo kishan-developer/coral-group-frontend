@@ -22,7 +22,7 @@ export default function VerticalsLandingPage() {
       />
 
       {/* HERO SECTION */}
-      <header className="relative h-[90vh] flex items-center overflow-hidden">
+      <header className="relative min-h-[70vh] md:h-[90vh] max-h-[1050px] flex items-center overflow-hidden pt-24 pb-12 md:py-0">
         <div className="absolute inset-0 z-0">
           <Image
             src="/New_Banner_Images/CAM_6_NEW_FINAL.jpg"
@@ -34,30 +34,30 @@ export default function VerticalsLandingPage() {
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent"></div>
         </div>
 
-        <div className="container mx-auto px-6 relative z-10">
-          <div className="flex items-center gap-6 mb-4">
-            <div className="w-1 h-24 bg-[#94cb3d]"></div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 w-full">
+          <div className="flex items-center gap-4 sm:gap-6 mb-4">
+            <div className="w-1 h-16 sm:h-24 bg-[#94cb3d] flex-shrink-0"></div>
             <div>
-              <p className="text-[#94cb3d] font-bold tracking-[0.3em] uppercase text-sm mb-2">Coral-Group</p>
-              <h1 className="text-6xl md:text-8xl font-black mb-4 leading-none uppercase">
+              <p className="text-[#94cb3d] font-bold tracking-[0.2em] sm:tracking-[0.3em] uppercase text-xs sm:text-sm mb-2">Coral-Group</p>
+              <h1 className="text-4xl sm:text-6xl md:text-8xl font-black mb-4 leading-none uppercase">
                 Verticals
               </h1>
             </div>
           </div>
-          <p className="max-w-2xl text-gray-300 text-xl leading-relaxed ml-10">
+          <p className="max-w-2xl text-gray-300 text-base sm:text-xl leading-relaxed ml-0 sm:ml-10">
             Diversified excellence across Real Estate, Luxury Retail, International Trade, and Philanthropy.
           </p>
         </div>
       </header>
 
       {/* 2. Verticals Grid */}
-      <section className="container mx-auto px-6 py-20">
-        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-12">
+      <section className="max-w-7xl mx-auto px-4 sm:px-6 py-12 md:py-20">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6 md:gap-10">
           {verticals.map((vertical, idx) => (
             <Link 
               key={vertical.slug} 
               href={`/verticals/${vertical.slug}`}
-              className="group relative h-[600px] rounded-[3rem] overflow-hidden border border-white/5 hover:border-[#94cb3d]/20 transition-all duration-700 bg-[#141414]"
+              className="group relative h-[400px] sm:h-[500px] md:h-[600px] rounded-[1.5rem] md:rounded-[3rem] overflow-hidden border border-white/5 hover:border-[#94cb3d]/20 transition-all duration-700 bg-[#141414]"
             >
               <div className="absolute inset-0 z-0">
                 <Image
@@ -69,11 +69,11 @@ export default function VerticalsLandingPage() {
                 <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent"></div>
               </div>
 
-              <div className="absolute inset-0 p-12 flex flex-col justify-end z-10">
-                <div className="mb-6 transform translate-y-8 group-hover:translate-y-0 transition-transform duration-700">
-                  <span className="text-[#94cb3d] font-black uppercase tracking-[0.4em] text-[10px] mb-4 block opacity-0 group-hover:opacity-100 transition-opacity">Business Sector {idx + 1}</span>
-                  <h2 className="text-4xl font-black uppercase tracking-tighter leading-tight mb-4 group-hover:text-[#94cb3d] transition-colors">{vertical.title}</h2>
-                  <p className="text-gray-400 text-sm font-medium uppercase tracking-widest leading-relaxed mb-8 line-clamp-2">
+              <div className="absolute inset-0 p-6 sm:p-10 md:p-12 flex flex-col justify-end z-10">
+                <div className="mb-4 sm:mb-6 transform md:translate-y-8 md:group-hover:translate-y-0 transition-transform duration-700">
+                  <span className="text-[#94cb3d] font-black uppercase tracking-[0.3em] sm:tracking-[0.4em] text-[10px] mb-3 block md:opacity-0 md:group-hover:opacity-100 transition-opacity">Business Sector {idx + 1}</span>
+                  <h2 className="text-2xl sm:text-3xl md:text-4xl font-black uppercase tracking-tighter leading-tight mb-3 group-hover:text-[#94cb3d] transition-colors">{vertical.title}</h2>
+                  <p className="text-gray-400 text-xs sm:text-sm font-medium uppercase tracking-widest leading-relaxed mb-4 sm:mb-8 line-clamp-2">
                     {vertical.subtitle}
                   </p>
                 </div>
@@ -112,14 +112,14 @@ export default function VerticalsLandingPage() {
       </section>
 
       {/* 4. Footer CTA */}
-      <section className="py-40 container mx-auto px-6 text-center">
+      <section className="py-16 md:py-32 max-w-7xl mx-auto px-4 sm:px-6 text-center">
         <motion.div
            initial={{ opacity: 0 }}
            whileInView={{ opacity: 1 }}
            transition={{ duration: 1 }}
         >
-          <h2 className="text-6xl md:text-8xl font-black uppercase tracking-tighter mb-12 italic italic">Join Our <br /> <span className="text-[#94cb3d]">Journey</span></h2>
-          <p className="max-w-2xl mx-auto text-xl text-gray-500 uppercase tracking-widest font-bold mb-16">
+          <h2 className="text-4xl sm:text-6xl md:text-8xl font-black uppercase tracking-tighter mb-8 md:mb-12 italic">Join Our <br /> <span className="text-[#94cb3d]">Journey</span></h2>
+          <p className="max-w-2xl mx-auto text-sm sm:text-lg md:text-xl text-gray-500 uppercase tracking-widest font-bold mb-10 md:mb-16">
             Connecting industries, empowering communities, and shaping a sustainable future on a global scale.
           </p>
           <button className="bg-white text-black px-8 py-4 sm:px-12 sm:py-6 md:px-16 md:py-8 rounded-full font-black text-lg sm:text-xl md:text-2xl hover:bg-[#94cb3d] transition-all hover:scale-105 active:scale-95 shadow-2xl">

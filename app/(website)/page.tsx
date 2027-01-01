@@ -183,23 +183,23 @@ export default function Home() {
               onClick={e => e.stopPropagation()}
             >
               {/* Header */}
-              <div className="bg-gradient-to-r from-[#94cb3d] to-[#5a8a1a] px-6 py-4 flex items-center justify-between">
-                <div className="flex items-center gap-3">
+              <div className="bg-gradient-to-r from-[#94cb3d] to-[#5a8a1a] px-4 sm:px-6 py-3 sm:py-4 flex items-center justify-between gap-2">
+                <div className="flex items-center gap-2 sm:gap-3 min-w-0">
                   {selectedProject && (
-                    <button onClick={() => { setSelectedProject(null); setFormStatus("idle"); setFormData({ clientName: "", email: "", phone: "", message: "" }); }} className="p-1.5 hover:bg-black/20 rounded-full transition-colors">
+                    <button onClick={() => { setSelectedProject(null); setFormStatus("idle"); setFormData({ clientName: "", email: "", phone: "", message: "" }); }} className="p-1.5 hover:bg-black/20 rounded-full transition-colors flex-shrink-0">
                       <ArrowLeft className="text-black w-5 h-5" />
                     </button>
                   )}
-                  <div>
-                    <h2 className="text-xl font-black text-black uppercase tracking-tight">
+                  <div className="min-w-0">
+                    <h2 className="text-base sm:text-xl font-black text-black uppercase tracking-tight truncate">
                       {selectedProject ? `Enquire: ${selectedProject.title}` : "Featured Projects"}
                     </h2>
-                    <p className="text-black/70 text-xs font-medium">
+                    <p className="text-black/70 text-[11px] sm:text-xs font-medium truncate">
                       {selectedProject ? selectedProject.location : "Explore our premium properties"}
                     </p>
                   </div>
                 </div>
-                <button onClick={resetAndClose} className="p-2 hover:bg-black/20 rounded-full transition-colors">
+                <button onClick={resetAndClose} className="p-1.5 sm:p-2 hover:bg-black/20 rounded-full transition-colors flex-shrink-0">
                   <X className="text-black w-5 h-5" />
                 </button>
               </div>
@@ -209,7 +209,7 @@ export default function Home() {
 
                 {/* PROJECT CARDS VIEW */}
                 {!selectedProject && (
-                  <div className="p-6">
+                  <div className="p-4 sm:p-6">
                     <motion.div variants={container} initial="hidden" animate="visible" className="grid grid-cols-1 md:grid-cols-2 gap-5">
                       {projects.map((project) => (
                         <motion.div
@@ -227,23 +227,23 @@ export default function Home() {
                           <div className="p-5">
                             <h3 className="text-lg font-black text-white uppercase tracking-tight mb-1">{project.title}</h3>
                             <p className="text-xs text-gray-500 mb-3 uppercase tracking-wider">{project.type}</p>
-                            <div className="flex items-center gap-2 text-gray-500 mb-5">
-                              <MapPin size={16} className="text-[#94cb3d]" />
-                              <span className="text-xs">{project.location}</span>
+                            <div className="flex items-start gap-2 text-gray-500 mb-5">
+                              <MapPin size={16} className="text-[#94cb3d] flex-shrink-0 mt-0.5" />
+                              <span className="text-xs leading-relaxed">{project.location}</span>
                             </div>
 
 
-                            <div className="flex gap-4">
+                            <div className="flex flex-col sm:flex-row gap-2.5 sm:gap-3">
                               <button
                                 onClick={() => handleEnquire(project)}
-                                className="inline-flex items-center gap-2 bg-[#94cb3d] hover:bg-[#7ab532] text-black px-5 py-2.5 rounded-xl transition-all text-xs font-black uppercase tracking-widest"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#94cb3d] hover:bg-[#7ab532] text-black px-4 py-2.5 rounded-xl transition-all text-xs font-black uppercase tracking-wider"
                               >
                                 Get In Touch <ArrowUpRight size={14} />
                               </button>
 
                               <button
                                 onClick={() => window.location.href = project.project_url}
-                                className="inline-flex items-center gap-2 bg-[#94cb3d] hover:bg-[#7ab532] text-black px-5 py-2.5 rounded-xl transition-all text-xs font-black uppercase tracking-widest"
+                                className="w-full sm:w-auto inline-flex items-center justify-center gap-2 bg-[#94cb3d] hover:bg-[#7ab532] text-black px-4 py-2.5 rounded-xl transition-all text-xs font-black uppercase tracking-wider"
                               >
                                 Explore Now <ArrowUpRight size={14} />
                               </button>

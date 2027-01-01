@@ -112,49 +112,46 @@ export default function Transparent_Header() {
     };
 
     return (
-        <header id="header" className="bg-[#1e1e1e]/90 md:bg-[#1e1e1e]/75 backdrop-blur-md md:h-40 opacity-100 fixed w-full h-20 top-0 z-[200] flex flex-col justify-center">
+        <header id="header" className="bg-[#1e1e1e]/90 md:bg-[#1e1e1e]/80 backdrop-blur-md fixed w-full top-0 left-0 z-[200] border-b border-white/5">
 
-            <div className="hidden header text-white h-10 w-full md:flex items-center justify-around text-sm px-4">
-                <div className="flex gap-4 mt-6">
-                    <a href="https://www.facebook.com/coralgroupoff" className="w-10 h-10 bg-[#94cc3c]/70 rounded-lg flex items-center justify-center bg-[#94cc3c]/50 transition">
-                        <Facebook className="w-5 h-5" />
+            {/* Desktop Top Bar */}
+            <div className="hidden md:flex max-w-7xl mx-auto text-white pt-2.5 pb-1 w-full items-center justify-between text-xs lg:text-sm px-6 lg:px-8">
+                <div className="flex items-center gap-2.5">
+                    <a href="https://www.facebook.com/coralgroupoff" className="w-8 h-8 bg-[#94cc3c]/60 hover:bg-[#94cc3c] hover:text-black rounded-lg flex items-center justify-center transition">
+                        <Facebook className="w-4 h-4" />
                     </a>
-                    <a href="https://www.instagram.com/coralgroupoff?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" className="w-10 h-10 bg-[#94cc3c]/70 rounded-lg flex items-center justify-center bg-[#94cc3c]/50 transition">
-                        <Instagram className="w-5 h-5" />
+                    <a href="https://www.instagram.com/coralgroupoff?utm_source=ig_web_button_share_sheet&igsh=ZDNlZDc0MzIxNw==" className="w-8 h-8 bg-[#94cc3c]/60 hover:bg-[#94cc3c] hover:text-black rounded-lg flex items-center justify-center transition">
+                        <Instagram className="w-4 h-4" />
                     </a>
-                    <a href="https://www.linkedin.com/company/coralgroupoff/posts/?feedView=all" className="w-10 h-10 bg-[#94cc3c]/70 rounded-lg flex items-center justify-center bg-[#94cc3c]/50 transition">
-                        <Linkedin className="w-5 h-5" />
+                    <a href="https://www.linkedin.com/company/coralgroupoff/posts/?feedView=all" className="w-8 h-8 bg-[#94cc3c]/60 hover:bg-[#94cc3c] hover:text-black rounded-lg flex items-center justify-center transition">
+                        <Linkedin className="w-4 h-4" />
                     </a>
-                    <a href="https://www.youtube.com/@CoralGroupVns" className="w-10 h-10 bg-[#94cc3c]/70 rounded-lg flex items-center justify-center bg-[#94cc3c]/50 transition">
-                        <Youtube className="w-5 h-5" />
+                    <a href="https://www.youtube.com/@CoralGroupVns" className="w-8 h-8 bg-[#94cc3c]/60 hover:bg-[#94cc3c] hover:text-black rounded-lg flex items-center justify-center transition">
+                        <Youtube className="w-4 h-4" />
                     </a>
                 </div>
-                <div className="flex">
+                <div className="flex items-center text-gray-200">
                     Phone : (+91) 780-000-0097 | Email : info@coral-group.in
                 </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 w-full flex">
-                <div className="flex items-center justify-between h-fit w-full gap-2">
+            {/* Logo & Mobile Menu Row */}
+            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full py-2.5 md:py-1.5">
+                <div className="flex items-center justify-between w-full gap-3">
 
-                    {/* Desktop Actions */}
-                    <div className="hidden md:flex items-center gap-2 text-white cursor-pointer w-[30%]">
-
-                    </div>
+                    {/* Desktop Left Spacer */}
+                    <div className="hidden md:flex items-center w-[20%]" />
 
                     {/* Logo */}
-                    <Link href="/" className="flex flex-1 items-center justify-start md:justify-center min-w-0">
-                        <div className="p-1 sm:p-2 flex items-center justify-start md:justify-center lg:w-[80%] w-full h-full">
-                            <SiteLogo
-                                alt="logo"
-                                className="max-h-12 sm:max-h-14 md:max-h-16 w-auto max-w-[200px] sm:max-w-[260px] md:max-w-[320px] object-contain"
-                            />
-                        </div>
+                    <Link href="/" className="flex flex-1 items-center justify-start md:justify-center min-w-0 py-0.5">
+                        <SiteLogo
+                            alt="logo"
+                            className="h-12 sm:h-14 md:h-16 w-auto max-w-[230px] sm:max-w-[280px] md:max-w-[340px] object-contain"
+                        />
                     </Link>
 
-
-                    {/* Desktop Actions */}
-                    <div className="hidden md:flex items-end justify-end gap-4 w-[30%]">
+                    {/* Desktop Right Actions */}
+                    <div className="hidden md:flex items-center justify-end gap-4 w-[20%]">
                         {/* Fullscreen Toggle Button */}
                         <button
                             onClick={toggleFullscreen}
@@ -171,16 +168,19 @@ export default function Transparent_Header() {
 
                     {/* Mobile Menu Button */}
                     <button
+                        type="button"
                         onClick={() => setMobileMenuOpen(!mobileMenuOpen)}
-                        className="md:hidden p-2 rounded-lg text-[#94cb3d] hover:bg-gray-100"
+                        aria-label="Toggle navigation menu"
+                        className="md:hidden flex-shrink-0 p-2 rounded-lg text-[#94cb3d] hover:bg-white/10 transition-colors"
                     >
-                        {mobileMenuOpen ? <X /> : <Menu />}
+                        {mobileMenuOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
                     </button>
                 </div>
             </div>
-            
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-                <div className="flex items-center justify-center h-16">
+
+            {/* Desktop Navigation Row */}
+            <div className="hidden md:block max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 w-full">
+                <div className="flex items-center justify-center h-12">
 
                     {/* Desktop Navigation */}
                     <nav className="hidden md:flex items-center gap-8 relative">

@@ -96,7 +96,7 @@ export default function ContactSection() {
   };
 
   return (
-    <section className="relative w-[90vw] text-white overflow-hidden">
+    <section className="relative w-full text-white overflow-hidden">
 
       {/* GRID BACKGROUND */}
       <div
@@ -111,12 +111,12 @@ export default function ContactSection() {
       {/* subtle grid */}
       <div className="absolute inset-0 bg-[linear-gradient(rgba(255,255,255,0.04)_1px,transparent_1px),linear-gradient(90deg,rgba(255,255,255,0.04)_1px,transparent_1px)] bg-[size:40px_40px] opacity-20" />
 
-      <div className="relative max-w-7xl mx-auto px-6 py-24 text-center">
+      <div className="relative max-w-7xl mx-auto px-4 sm:px-6 py-14 md:py-24 text-center">
         <span className="inline-block mb-6 px-6 py-2 border border-[#94cb3d]/40 text-[#94cb3d] tracking-widest text-xs">
           GET IN TOUCH
         </span>
 
-        <h1 className="font-serif text-4xl md:text-6xl font-semibold leading-tight">
+        <h1 className="font-serif text-3xl sm:text-4xl md:text-6xl font-semibold leading-tight">
           Let’s Build the Future
           <br />
           <span className="text-[#94cb3d] italic">Together</span>
@@ -128,26 +128,26 @@ export default function ContactSection() {
         </p>
 
         {/* buttons */}
-        <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/contact" className="flex items-center justify-center gap-2 bg-[#94cb3d] text-black px-8 py-3 text-sm font-medium hover:opacity-90 transition">
+        <div className="mt-8 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-center">
+          <a href="/contact" className="w-full sm:w-auto flex items-center justify-center gap-2 bg-[#94cb3d] text-black px-6 sm:px-8 py-3 text-sm font-medium hover:opacity-90 transition">
             Contact Coral Group <ArrowRight size={16} />
           </a>
           <button
             onClick={() => handleBrochureClick("coral-skyline", "Coral Skyline")}
-            className="px-8 py-3 text-sm font-medium border border-[#94cb3d]/50 text-[#94cb3d] hover:bg-[#94cb3d]/10 transition flex items-center gap-2"
+            className="w-full sm:w-auto justify-center px-6 sm:px-8 py-3 text-sm font-medium border border-[#94cb3d]/50 text-[#94cb3d] hover:bg-[#94cb3d]/10 transition flex items-center gap-2"
           >
             <FileText size={16} /> Download Coral Skyline
           </button>
           <button
             onClick={() => handleBrochureClick("coral-studios", "Coral Studios")}
-            className="px-8 py-3 text-sm font-medium border border-[#94cb3d]/50 text-[#94cb3d] hover:bg-[#94cb3d]/10 transition flex items-center gap-2"
+            className="w-full sm:w-auto justify-center px-6 sm:px-8 py-3 text-sm font-medium border border-[#94cb3d]/50 text-[#94cb3d] hover:bg-[#94cb3d]/10 transition flex items-center gap-2"
           >
             <FileText size={16} /> Download Coral Studios
           </button>
         </div>
 
         {/* contact cards */}
-        <div className="mt-20 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="mt-12 md:mt-20 grid grid-cols-1 sm:grid-cols-3 gap-4 sm:gap-6">
           <ContactCard icon={<Mail />} text="info@coral-group.in" />
           <ContactCard icon={<Phone />} text="(+91) 780-000-0097" />
 

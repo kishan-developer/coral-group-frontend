@@ -140,7 +140,7 @@ const Page = () => {
 
 
             {/* 1. Hero / Introduction Section */}
-            <header className="relative h-[90vh] flex items-center overflow-hidden">
+            <header className="relative min-h-[70vh] md:h-[90vh] max-h-[1050px] flex items-center overflow-hidden pt-24 pb-12 md:py-0">
                 <div className="absolute inset-0 z-0">
                     <Image
                         src="/Office/AMN_4991.jpeg"
@@ -152,18 +152,18 @@ const Page = () => {
                     <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent"></div>
                 </div>
 
-                <div className="container mx-auto px-6 relative z-10">
-                    <div className="flex items-center gap-6 mb-4">
-                        <div className="w-1 h-24 bg-[#94cb3d]"></div>
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 w-full">
+                    <div className="flex items-center gap-4 sm:gap-6 mb-4">
+                        <div className="w-1 h-16 sm:h-24 bg-[#94cb3d] flex-shrink-0"></div>
                         <div>
-                            <p className="text-[#94cb3d] font-bold tracking-[0.3em] uppercase text-sm mb-2">Coral-Group</p>
-                            <h1 className="text-6xl md:text-7xl font-black mb-4 leading-none uppercase">
+                            <p className="text-[#94cb3d] font-bold tracking-[0.2em] sm:tracking-[0.3em] uppercase text-xs sm:text-sm mb-2">Coral-Group</p>
+                            <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-4 leading-none uppercase">
                                 Our <br />
                                 <span className='text-[#94cb3d]'>Gallery</span>
                             </h1>
                         </div> 
                     </div>
-                    <p className="max-w-2xl text-gray-300 text-xl leading-relaxed ml-10">
+                    <p className="max-w-2xl text-gray-300 text-base sm:text-xl leading-relaxed ml-0 sm:ml-10">
                         Explore the visual journey of Coral Group's landmark projects, corporate culture, and technical brilliance.
                     </p>
                 </div>
@@ -173,7 +173,7 @@ const Page = () => {
 
 
             {/* SEARCH AND FILTERS */}
-            <section className="sticky top-0 z-40 bg-[#0f0f0f]/80 backdrop-blur-xl border-b border-white/5 py-8">
+            <section className="sticky top-[68px] md:top-[140px] z-30 bg-[#0f0f0f]/90 backdrop-blur-xl border-b border-white/5 py-4 md:py-6">
                 <div className="container mx-auto px-6">
                     <div className="flex flex-col lg:flex-row items-center justify-between gap-8">
                         {/* Search Bar */}

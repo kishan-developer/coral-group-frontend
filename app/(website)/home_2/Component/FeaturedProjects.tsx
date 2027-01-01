@@ -103,13 +103,13 @@ export default function FeaturedProjects() {
         viewport={{ once: true }}
       >
         {/* HEADER */}
-        <motion.div variants={card} className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-20">
+        <motion.div variants={card} className="flex flex-col lg:flex-row lg:items-center lg:justify-between mb-10 md:mb-20">
           <div>
-            <p className="text-xs tracking-[0.35em] uppercase text-[#94cb3d] mb-4">
+            <p className="text-xs tracking-[0.35em] uppercase text-[#94cb3d] mb-3 md:mb-4">
               Featured Projects
             </p>
 
-            <h2 className="text-4xl md:text-5xl font-serif font-medium">
+            <h2 className="text-3xl sm:text-4xl md:text-5xl font-serif font-medium">
               Architectural <span className="text-[#94cb3d]">Excellence</span>
             </h2>
           </div>
@@ -137,41 +137,41 @@ export default function FeaturedProjects() {
               onClick={() => window.location.href = project.project_url}
             >
               {/* IMAGE */}
-              <div className="relative h-[280px] md:h-[360px] w-full overflow-hidden">
+              <div className="relative min-h-[340px] sm:h-[340px] md:h-[380px] w-full overflow-hidden">
                 <img
                   src={project.image}
                   alt={project.title}
-                  className="h-full w-full object-cover transition-transform duration-700 group-hover:scale-110"
+                  className="h-full w-full min-h-[340px] object-cover transition-transform duration-700 group-hover:scale-110"
                 />
 
                 {/* OVERLAY */}
-                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/40 to-transparent" />
+                <div className="absolute inset-0 bg-gradient-to-t from-black via-black/50 to-transparent" />
               </div>
 
               {/* CONTENT */}
-              <div className="absolute bottom-0 left-0 p-6 w-full">
+              <div className="absolute bottom-0 left-0 p-4 sm:p-6 w-full">
 
-                <span className={`inline-block top-5 left-5 text-black font-bold px-4 py-2 rounded-lg text-sm font-medium mb-3 cursor-default ${project.Status === 'Sold Out' ? 'bg-red-500 text-white' : 'bg-[#94cb3d]'}`}>
+                <span className={`inline-block text-black font-bold px-3 py-1.5 rounded-lg text-xs sm:text-sm mb-2.5 cursor-default ${project.Status === 'Sold Out' ? 'bg-red-500 text-white' : 'bg-[#94cb3d]'}`}>
                   {project.Status}
                 </span>
 
-                <div className="flex items-center gap-4 mb-3">
-                  <span className="border border-[#94cb3d]/50 text-xs px-3 py-1 text-[#94cb3d] capitalize">
+                <div className="flex flex-wrap items-center gap-2 mb-2.5">
+                  <span className="border border-[#94cb3d]/50 text-[11px] sm:text-xs px-2.5 py-1 text-[#94cb3d] capitalize">
                     {project.Configuration}
                   </span>
 
                 </div>
 
-                <h3 className="text-xl font-medium mb-2">
+                <h3 className="text-lg sm:text-xl font-medium mb-1.5">
                   {project.title}
                 </h3>
-                <h2 className="text-xs text-white/60 mb-2 uppercase">
+                <h2 className="text-[11px] sm:text-xs text-white/60 mb-2 uppercase">
                   {project.type}
                 </h2>
 
-                <p className="flex items-center gap-2 text-sm text-white/60">
-                  <MapPin size={14} className="text-[#94cb3d]" />
-                  {project.location}
+                <p className="flex items-start gap-2 text-xs sm:text-sm text-white/70">
+                  <MapPin size={14} className="text-[#94cb3d] flex-shrink-0 mt-0.5" />
+                  <span>{project.location}</span>
                 </p>
               </div>
 

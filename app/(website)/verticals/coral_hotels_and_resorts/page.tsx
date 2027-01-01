@@ -112,7 +112,7 @@ export default function HotelsPage() {
     <div className="bg-[#0a0a0a] text-white min-h-screen font-sans selection:bg-[#94cb3d] selection:text-black ">
 
       {/* 1. LUXURY HERO */}
-      <section className="relative h-[100vh] flex items-center overflow-hidden border-b border-white/5">
+      <section className="relative min-h-[85vh] md:h-[100vh] max-h-[1050px] flex items-center overflow-hidden border-b border-white/5 pt-24 pb-28 md:py-0">
         <div className="absolute inset-0 z-0">
           <img
             src="/Office/AMN_4991.jpeg"
@@ -123,25 +123,25 @@ export default function HotelsPage() {
         </div>
 
 
-        <div className="container mx-auto px-6 relative z-10">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 w-full">
           <motion.div
             initial={{ opacity: 0, x: -30 }}
             animate={{ opacity: 1, x: 0 }}
             transition={{ duration: 0.8 }}
           >
-            <span className="text-[#94cb3d] font-black tracking-[0.5em] uppercase text-xs mb-8 block">Premium Hospitality</span>
-            <h1 className="text-7xl md:text-7xl font-black mb-8 leading-none uppercase tracking-tighter ">
+            <span className="text-[#94cb3d] font-black tracking-[0.3em] sm:tracking-[0.5em] uppercase text-xs mb-4 sm:mb-8 block">Premium Hospitality</span>
+            <h1 className="text-4xl sm:text-6xl md:text-7xl font-black mb-6 sm:mb-8 leading-none uppercase tracking-tighter">
               CORAL <br />
               <span className="text-[#94cb3d]">HOTELS </span>
             </h1>
-            <p className="max-w-2xl text-xl md:text-2xl text-white font-medium leading-relaxed italic border-l-2 border-[#94cb3d] pl-8">
+            <p className="max-w-2xl text-sm sm:text-lg md:text-2xl text-white font-medium leading-relaxed italic border-l-2 border-[#94cb3d] pl-4 sm:pl-8">
               "Experience luxury redefined. From exquisite dining to world-class accommodations, discover the art of hospitality at Coral Hotels & Resorts."
             </p>
           </motion.div>
         </div>
 
         {/* Floating Platform Anchors */}
-        <div className="absolute bottom-12 left-0 w-full px-6 flex justify-center gap-4">
+        <div className="absolute bottom-6 sm:bottom-12 left-0 w-full px-4 sm:px-6 flex flex-wrap justify-center gap-2.5 sm:gap-4">
           {PLATFORMS.map((p, idx) => (
             <motion.a
               key={p.name}
@@ -233,18 +233,18 @@ export default function HotelsPage() {
       </section>
 
       {/* 4. HOTEL FEATURES */}
-      <section className="py-32 bg-[#0f0f0f]">
-        <div className="container mx-auto px-6">
-          <div className="text-center mb-20">
-            <span className="text-[#94cb3d] font-black tracking-[0.4em] uppercase text-xs mb-4 block">Our Excellence</span>
-            <h2 className="text-5xl md:text-6xl font-semibold leading-none uppercase tracking-tighter">Premium <span className="text-[#94cb3d]">Features</span></h2>
+      <section className="py-16 md:py-28 bg-[#0f0f0f]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="text-center mb-12 md:mb-20">
+            <span className="text-[#94cb3d] font-black tracking-[0.3em] sm:tracking-[0.4em] uppercase text-xs mb-4 block">Our Excellence</span>
+            <h2 className="text-3xl sm:text-5xl md:text-6xl font-semibold leading-none uppercase tracking-tighter">Premium <span className="text-[#94cb3d]">Features</span></h2>
           </div>
-          <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-8">
+          <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-5 sm:gap-8">
             {HOTEL_FEATURES.map((feature, idx) => (
-              <div key={idx} className="group p-10 bg-[#141414] border border-white/5 hover:border-[#94cb3d]/30 transition-all duration-500 hover:-translate-y-2">
+              <div key={idx} className="group p-6 sm:p-10 bg-[#141414] border border-white/5 hover:border-[#94cb3d]/30 transition-all duration-500 hover:-translate-y-2">
                 <div className="text-[#94cb3d] mb-6 group-hover:scale-110 transition-transform">{feature.icon}</div>
-                <h4 className="text-xl font-black uppercase mb-4 tracking-tight">{feature.title}</h4>
-                <p className="text-gray-500 leading-relaxed text-sm uppercase tracking-wide">{feature.desc}</p>
+                <h4 className="text-lg sm:text-xl font-black uppercase mb-3 sm:mb-4 tracking-tight">{feature.title}</h4>
+                <p className="text-gray-500 leading-relaxed text-xs sm:text-sm uppercase tracking-wide">{feature.desc}</p>
               </div>
             ))}
           </div>
@@ -252,14 +252,14 @@ export default function HotelsPage() {
       </section>
 
       {/* 5. GALLERY GRID */}
-      <section className="py-32 bg-[#0a0a0a]">
-        <div className="container mx-auto px-6">
-          <div className="flex flex-col lg:flex-row justify-between items-end gap-12 mb-20">
+      <section className="py-16 md:py-28 bg-[#0a0a0a]">
+        <div className="max-w-7xl mx-auto px-4 sm:px-6">
+          <div className="flex flex-col lg:flex-row justify-between items-start lg:items-end gap-8 lg:gap-12 mb-12 md:mb-20">
             <div>
-              <span className="text-[#94cb3d] font-black tracking-[0.4em] uppercase text-xs mb-4 block italic">Hotel Showcase</span>
-              <h2 className="text-5xl md:text-7xl font-black uppercase tracking-tighter leading-none ">HOTEL <br /> <span className="text-[#94cb3d]">GALLERY</span></h2>
+              <span className="text-[#94cb3d] font-black tracking-[0.3em] sm:tracking-[0.4em] uppercase text-xs mb-4 block italic">Hotel Showcase</span>
+              <h2 className="text-3xl sm:text-5xl md:text-7xl font-black uppercase tracking-tighter leading-none">HOTEL <br /> <span className="text-[#94cb3d]">GALLERY</span></h2>
             </div>
-            <div className="max-w-md text-right">
+            <div className="max-w-md text-left lg:text-right">
               <p className="text-gray-500 text-sm font-black uppercase tracking-widest leading-relaxed mb-6">
                 Explore our luxurious accommodations, fine dining experiences, and event spaces through our visual gallery.
               </p>
@@ -319,17 +319,17 @@ export default function HotelsPage() {
           )}
 
           {/* Hotel CTA Ribbon */}
-          <div className="mt-32 p-16 bg-[#94cb3d] rounded-[3rem] text-black relative overflow-hidden group">
+          <div className="mt-16 md:mt-28 p-6 sm:p-10 md:p-16 bg-[#94cb3d] rounded-[1.5rem] md:rounded-[3rem] text-black relative overflow-hidden group">
             <div className="absolute top-0 right-0 w-96 h-96 bg-black/5 rounded-full -mr-32 -mt-32" />
-            <div className="relative z-10 flex flex-col lg:flex-row items-center justify-between gap-12">
+            <div className="relative z-10 flex flex-col lg:flex-row items-start lg:items-center justify-between gap-8 lg:gap-12">
               <div>
-                <h2 className="text-5xl md:text-6xl font-black uppercase tracking-tighter mb-4 leading-none italic">BOOK YOUR <br />STAY TODAY.</h2>
-                <p className="text-xl font-bold opacity-70 tracking-tight uppercase">Experience luxury hospitality at its finest.</p>
+                <h2 className="text-3xl sm:text-5xl md:text-6xl font-black uppercase tracking-tighter mb-3 sm:mb-4 leading-none italic">BOOK YOUR <br />STAY TODAY.</h2>
+                <p className="text-sm sm:text-lg md:text-xl font-bold opacity-70 tracking-tight uppercase">Experience luxury hospitality at its finest.</p>
               </div>
-              <div className="flex flex-col gap-4">
+              <div className="flex flex-col gap-4 w-full lg:w-auto">
 
-                <a href="https://www.sandsofkashi.com/booking" className="px-12 py-6 bg-white/20 backdrop-blur-md border border-black/10 text-black rounded-full font-black text-xl hover:bg-black hover:text-[#94cb3d] transition-all flex items-center gap-4">
-                  <Mail size={24} /> SEND INQUIRY
+                <a href="https://www.sandsofkashi.com/booking" className="px-6 sm:px-10 py-4 sm:py-5 bg-white/20 backdrop-blur-md border border-black/10 text-black rounded-full font-black text-base sm:text-xl hover:bg-black hover:text-[#94cb3d] transition-all flex items-center justify-center gap-3">
+                  <Mail size={20} /> SEND INQUIRY
                 </a>
               </div>
             </div>

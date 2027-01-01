@@ -88,12 +88,12 @@ interface AchievementsAwardsProps {
 
 export default function AchievementsAwards({ metrics, awards, press, honors }: AchievementsAwardsProps) {
   return (
-    <section className="py-32 container mx-auto px-6 relative overflow-hidden">
+    <section className="py-16 md:py-28 max-w-7xl mx-auto px-4 sm:px-6 relative overflow-hidden">
       {/* SECTION HEADER */}
-      <div className="flex flex-col md:flex-row justify-between items-end gap-12 mb-20">
+      <div className="flex flex-col md:flex-row justify-between items-start md:items-end gap-8 md:gap-12 mb-12 md:mb-20">
         <div className="max-w-2xl">
-          <span className="text-[#94cb3d] font-black tracking-[0.4em] uppercase text-xs mb-4 block italic">Distinctions & Impact</span>
-          <h2 className="text-6xl md:text-8xl font-black uppercase tracking-tighter leading-none italic">
+          <span className="text-[#94cb3d] font-black tracking-[0.3em] sm:tracking-[0.4em] uppercase text-xs mb-4 block italic">Distinctions & Impact</span>
+          <h2 className="text-3xl sm:text-5xl md:text-7xl lg:text-8xl font-black uppercase tracking-tighter leading-none italic">
             ACHIEVEMENTS <br /> & <span className="text-[#94cb3d]">AWARDS</span>
           </h2>
         </div>

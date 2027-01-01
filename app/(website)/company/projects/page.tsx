@@ -89,18 +89,18 @@ const ProjectGallery = ({ project, className = "" }: { project: any, className?:
                 <div className="absolute inset-0 bg-black/10 group-hover:bg-transparent transition-colors duration-500"></div>
 
                 {/* Slider Controls */}
-                <div className="absolute inset-0 flex items-center justify-between px-4 opacity-0 group-hover:opacity-100 transition-opacity duration-300">
+                <div className="absolute inset-0 flex items-center justify-between px-3 sm:px-4 opacity-100 md:opacity-0 md:group-hover:opacity-100 transition-opacity duration-300">
                     <button
                         onClick={prevSlide}
-                        className="p-3 rounded-full bg-black/40 backdrop-blur-md border border-white/10 text-white hover:bg-[#94cb3d] hover:text-black transition-all transform hover:scale-110"
+                        className="p-2 sm:p-3 rounded-full bg-black/50 backdrop-blur-md border border-white/10 text-white hover:bg-[#94cb3d] hover:text-black transition-all transform hover:scale-110"
                     >
-                        <ChevronLeft className="w-6 h-6" />
+                        <ChevronLeft className="w-5 h-5 sm:w-6 sm:h-6" />
                     </button>
                     <button
                         onClick={nextSlide}
-                        className="p-3 rounded-full bg-black/40 backdrop-blur-md border border-white/10 text-white hover:bg-[#94cb3d] hover:text-black transition-all transform hover:scale-110"
+                        className="p-2 sm:p-3 rounded-full bg-black/50 backdrop-blur-md border border-white/10 text-white hover:bg-[#94cb3d] hover:text-black transition-all transform hover:scale-110"
                     >
-                        <ChevronRight className="w-6 h-6" />
+                        <ChevronRight className="w-5 h-5 sm:w-6 sm:h-6" />
                     </button>
                 </div>
 
@@ -212,7 +212,7 @@ const Page = () => {
             />
 
             {/* 1. Hero / Introduction Section */}
-            <header className="relative h-[80vh] md:h-[90vh] flex items-center overflow-hidden">
+            <header className="relative min-h-[70vh] md:h-[90vh] max-h-[1050px] flex items-center overflow-hidden pt-24 pb-12 md:py-0">
 
                 <div className="absolute inset-0 z-0">
                     <img
@@ -223,18 +223,18 @@ const Page = () => {
                     <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent"></div>
                 </div>
 
-                <div className="container mx-auto px-4 relative z-10">
-                    <div className="flex items-center gap-6 mb-4">
-                        <div className="w-1 h-24 bg-[#94cb3d]"></div>
+                <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 w-full">
+                    <div className="flex items-center gap-4 sm:gap-6 mb-4">
+                        <div className="w-1 h-16 sm:h-24 bg-[#94cb3d] flex-shrink-0"></div>
                         <div>
-                            <p className="text-[#94cb3d] font-bold tracking-[0.3em] uppercase text-sm mb-2">Coral-Group</p>
-                            <h1 className="text-4xl md:text-7xl font-black mb-4 leading-none uppercase">
+                            <p className="text-[#94cb3d] font-bold tracking-[0.2em] sm:tracking-[0.3em] uppercase text-xs sm:text-sm mb-2">Coral-Group</p>
+                            <h1 className="text-3xl sm:text-5xl md:text-7xl font-black mb-4 leading-none uppercase">
                                 Explore Our All  <br />
                                 <span className='text-[#94cb3d]'>Projects</span>
                             </h1>
                         </div>
                     </div>
-                    <p className="max-w-2xl text-gray-300 text-xl leading-relaxed ml-3 md:ml-10">
+                    <p className="max-w-2xl text-gray-300 text-base sm:text-xl leading-relaxed ml-0 sm:ml-10">
 
 
                         Coral Group is a global leader in infrastructure, engineering, and modern development—shaping the skylines of tomorrow with integrity, innovation, and precision.
@@ -255,7 +255,7 @@ const Page = () => {
                         </p>
                     </div>
 
-                    <div className="space-y-40">
+                    <div className="space-y-16 md:space-y-28 lg:space-y-40">
                         {projects.map((project, idx) => (
                             <div key={project.id} className="grid grid-cols-1 lg:grid-cols-12  gap-10 md:gap-16 items-center ">
 
@@ -363,24 +363,24 @@ const Page = () => {
 
                     {/* Text Section */}
                     <div className="relative z-10 max-w-2xl">
-                        <h2 className="text-4xl md:text-6xl lg:text-5xl font-black leading-tight mb-4 md:mb-6">
+                        <h2 className="text-2xl sm:text-4xl md:text-6xl lg:text-5xl font-black leading-tight mb-4 md:mb-6">
                             BUILD YOUR  FUTURE <br/> WITH US.
                         </h2>
-                        <p className="text-lg md:text-xl font-medium opacity-80">
+                        <p className="text-sm sm:text-lg md:text-xl font-medium opacity-80">
                             Whether it's a project proposal or a career inquiry, we want to hear from you.
                         </p>
                     </div>
 
                     {/* Buttons Section */}
-                    <div className="flex flex-col sm:flex-col gap-4 relative z-10 w-full lg:w-auto">
+                    <div className="flex flex-col sm:flex-row lg:flex-col gap-3 sm:gap-4 relative z-10 w-full lg:w-auto">
 
                         {/* Work With Us Button */}
-                        <a href="/company/projects/" className="bg-black text-white px-8 py-4 md:px-10 md:py-5 rounded-full font-black text-base md:text-lg hover:scale-105 transition-transform flex items-center justify-center w-full sm:w-auto">
+                        <a href="/company/projects/" className="bg-black text-white px-6 py-3.5 md:px-10 md:py-5 rounded-full font-black text-sm md:text-lg hover:scale-105 transition-transform flex items-center justify-center w-full sm:w-auto">
                             Our Projects <ArrowRight className="ml-2 md:ml-3 w-5 h-5" />
                         </a>
 
                         {/* Contact Us Button */}
-                        <a href="/contact" className="bg-transparent border-2 border-black text-black px-8 py-4 md:px-10 md:py-5 rounded-full font-black text-base md:text-lg hover:bg-black hover:text-[#94cb3d] transition-all w-full sm:w-auto">
+                        <a href="/contact" className="bg-transparent border-2 border-black text-black px-6 py-3.5 md:px-10 md:py-5 rounded-full font-black text-sm md:text-lg hover:bg-black hover:text-[#94cb3d] transition-all flex items-center justify-center w-full sm:w-auto">
                             CONTACT US
                         </a>
 

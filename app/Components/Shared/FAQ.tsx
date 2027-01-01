@@ -86,18 +86,18 @@ const FAQ: React.FC = () => {
               <button
                 type="button"
                 onClick={() => setOpenIndex(openIndex === index ? null : index)}
-                className="w-full text-[#94cb3d] px-6 py-4 text-left flex items-center justify-between transition-colors hover:bg-[#94cb3d]/5 cursor-pointer focus:outline-none"
+                className="w-full text-[#94cb3d] px-4 sm:px-6 py-4 text-left flex items-center justify-between gap-3 transition-colors hover:bg-[#94cb3d]/5 cursor-pointer focus:outline-none"
               >
-                <span className="text-white">{faq.question}</span>
+                <span className="text-white text-sm sm:text-base">{faq.question}</span>
                 <ChevronDown
-                  className={`w-5 h-5 text-[#94cb3d] transition-transform ${openIndex === index ? "transform rotate-180" : ""
+                  className={`w-5 h-5 flex-shrink-0 text-[#94cb3d] transition-transform ${openIndex === index ? "transform rotate-180" : ""
                     }`}
                 />
               </button>
 
               {openIndex === index && (
-                <div className="px-6 pb-4 bg-[#1e1e1e]">
-                  <p className="text-gray-400">{faq.answer}</p>
+                <div className="px-4 sm:px-6 pb-4 bg-[#1e1e1e]">
+                  <p className="text-gray-400 text-sm sm:text-base leading-relaxed">{faq.answer}</p>
                 </div>
               )}
             </div>
