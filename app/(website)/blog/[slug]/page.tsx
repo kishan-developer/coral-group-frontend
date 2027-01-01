@@ -3,6 +3,7 @@
 import React, { useState, useEffect } from 'react';
 import { useParams, useRouter } from 'next/navigation';
 import { Calendar, User, Tag, ArrowLeft, ArrowRight, Clock, Share2, Image as ImageIcon } from 'lucide-react';
+import BlogContentRenderer from '@/components/BlogContentRenderer';
 
 const API_BASE_URL = process.env.NEXT_PUBLIC_API_URL || 'http://localhost:2000/api/v1';
 
@@ -174,7 +175,7 @@ export default function BlogPostPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] pt-50">
+    <div className="min-h-screen bg-[#0a0a0a] pt-24 md:pt-44">
       {/* Header */}
       <header className=" sticky top-0 z-10">
         <div className="max-w-4xl mx-auto px-4 py-4 flex items-center justify-between">
@@ -206,7 +207,7 @@ export default function BlogPostPage() {
         </div>
 
         {/* Title */}
-        <h1 className="text-4xl md:text-5xl font-bold text-white mb-6 leading-tight">
+        <h1 className="text-2xl sm:text-4xl md:text-5xl font-bold text-white mb-6 leading-tight break-words">
           {post.title}
         </h1>
 
@@ -255,10 +256,7 @@ export default function BlogPostPage() {
             contentBlocks.map((block, index) => (
               <div key={block.id || index}>
                 {block.type === 'text' ? (
-                  <div
-                    className="prose prose-invert prose-lg max-w-none prose-headings:text-white prose-p:text-gray-300 prose-a:text-[#94cb3d] prose-strong:text-white prose-code:text-[#94cb3d] prose-pre:bg-[#1a1a1a] prose-h1:text-3xl prose-h2:text-2xl prose-h3:text-xl prose-ul:list-disc prose-ol:list-decimal prose-blockquote:border-l-4 prose-blockquote:border-[#94cb3d] prose-blockquote:pl-4 prose-blockquote:italic"
-                    dangerouslySetInnerHTML={{ __html: block.content || '' }}
-                  />
+                  <BlogContentRenderer content={block.content || ''} />
                 ) : block.type === 'image' ? (
                   <div className="my-8">
                     {block.url ? (

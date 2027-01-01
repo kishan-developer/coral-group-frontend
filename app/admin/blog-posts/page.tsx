@@ -122,14 +122,14 @@ export default function BlogPostsPage() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex items-center justify-between">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold">Blog Posts</h1>
-          <p className="text-gray-400 mt-2">Manage your blog content</p>
+          <h1 className="text-2xl sm:text-3xl font-bold">Blog Posts</h1>
+          <p className="text-gray-400 mt-1 sm:mt-2 text-sm">Manage your blog content</p>
         </div>
         <button
           onClick={() => router.push('/admin/blog-posts/new')}
-          className="flex items-center gap-2 px-4 py-2 bg-[#94cb3d] text-black rounded-lg font-semibold hover:bg-[#7ab32d] transition-colors"
+          className="w-full sm:w-auto flex items-center justify-center gap-2 px-4 py-2 bg-[#94cb3d] text-black rounded-lg font-semibold hover:bg-[#7ab32d] transition-colors"
         >
           <Plus className="w-5 h-5" />
           Create Post
@@ -164,7 +164,7 @@ export default function BlogPostsPage() {
       </div>
 
       {/* Stats Cards */}
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <div className="bg-[#1a1a1a] rounded-xl p-4 border border-white/10">
           <p className="text-gray-400 text-sm">Total Posts</p>
           <p className="text-2xl font-bold mt-1">{posts.length}</p>
@@ -192,7 +192,7 @@ export default function BlogPostsPage() {
       {/* Posts Table */}
       <div className="bg-[#1a1a1a] rounded-xl border border-white/10 overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full">
+          <table className="w-full min-w-[760px]">
             <thead>
               <tr className="border-b border-white/10">
                 <th className="text-left px-6 py-4 text-sm font-semibold text-gray-400">Title</th>

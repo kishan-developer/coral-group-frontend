@@ -204,7 +204,7 @@ const App = () => {
 
 
       {/* 1. Hero / Introduction Section */}
-      <header className="relative h-[90vh] flex items-center overflow-hidden">
+      <header className="relative min-h-[75vh] md:h-[90vh] max-h-[1050px] flex items-center overflow-hidden pt-20 md:pt-0">
         <div className="absolute inset-0 z-0">
           <img
             src="/Office/AMN_4991.jpeg"
@@ -214,15 +214,15 @@ const App = () => {
           <div className="absolute inset-0 bg-gradient-to-r from-black via-black/60 to-transparent"></div>
         </div>
 
-        <div className="container mx-auto px-6 relative z-10">
-          <div className="flex items-center gap-6 mb-4">
-            <div className="w-1 h-24 bg-[#94cb3d]"></div>
+        <div className="max-w-7xl mx-auto px-4 sm:px-6 relative z-10 w-full">
+          <div className="flex items-center gap-4 sm:gap-6 mb-4">
+            <div className="w-1 h-16 sm:h-24 bg-[#94cb3d] flex-shrink-0"></div>
             <div>
-              <p className="text-[#94cb3d] font-bold tracking-[0.3em] uppercase text-sm mb-2">Coral-Group</p>
-              <h1 className="text-6xl md:text-7xl font-black mb-4 leading-none uppercase">Team <br /><span className='text-[#94cb3d]'>Members</span></h1>
+              <p className="text-[#94cb3d] font-bold tracking-[0.2em] sm:tracking-[0.3em] uppercase text-xs sm:text-sm mb-2">Coral-Group</p>
+              <h1 className="text-4xl sm:text-5xl md:text-7xl font-black mb-4 leading-none uppercase">Team <br /><span className='text-[#94cb3d]'>Members</span></h1>
             </div>
           </div>
-          <p className="max-w-2xl text-gray-300 text-xl leading-relaxed ml-10">
+          <p className="max-w-2xl text-gray-300 text-base sm:text-xl leading-relaxed ml-0 sm:ml-10">
             Coral Group is a global leader in infrastructure and innovation, dedicated to shaping the skylines of tomorrow with integrity and precision.
           </p>
         </div>
@@ -230,13 +230,13 @@ const App = () => {
 
 
       {/* Leadership Section */}
-      <section className="relative z-10 max-w-7xl mx-auto px-6 py-32 ">
-        <div className="flex flex-col md:flex-row md:items-end justify-between mb-20 gap-6">
+      <section className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 py-16 md:py-24 lg:py-32">
+        <div className="flex flex-col md:flex-row md:items-end justify-between mb-12 md:mb-20 gap-6">
           <div>
-            <h2 className="text-[#94cb3d] text-sm font-bold tracking-[0.4em] uppercase mb-4 flex items-center">
+            <h2 className="text-[#94cb3d] text-xs sm:text-sm font-bold tracking-[0.3em] sm:tracking-[0.4em] uppercase mb-4 flex items-center">
               <UserCheck className="w-4 h-4 mr-2" /> Executive Board
             </h2>
-            <h3 className="text-5xl font-light tracking-tight">Company Leadership</h3>
+            <h3 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight">Company Leadership</h3>
           </div>
           <p className="text-gray-500 max-w-sm text-sm uppercase tracking-widest leading-loose">
             Architecting the future through strategic vision and a commitment to perfection.
@@ -325,7 +325,7 @@ const App = () => {
               <h2 className="text-[#94cb3d] text-sm font-bold tracking-[0.4em] uppercase mb-4 flex items-center">
                 <Trophy className="w-4 h-4 mr-2" /> Hall of Fame...
               </h2>
-              <h3 className="text-5xl font-light tracking-tight">Recognizing Excellence</h3>
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight">Recognizing Excellence</h3>
             </div>
             <p className="text-gray-500 max-w-sm text-[10px] uppercase tracking-[0.2em] leading-loose">
               Celebrating the visionaries and innovators who push the boundaries of what's possible at Coral Group.
@@ -474,7 +474,7 @@ const App = () => {
               <h2 className="text-[#94cb3d] text-sm font-bold tracking-[0.4em] uppercase mb-4 flex items-center">
                 <Camera className="w-4 h-4 mr-2" /> Life at Coral Group
               </h2>
-              <h3 className="text-5xl font-light tracking-tight mb-6 italic">People Behind the Excellence</h3>
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight mb-6 italic">People Behind the Excellence</h3>
               <p className="text-gray-500 text-sm tracking-widest leading-loose uppercase">
                 A glimpse into our collaborative ecosystem where creativity meets technical precision.
               </p>
@@ -539,7 +539,7 @@ const App = () => {
                 <h2 className="text-[#94cb3d] text-sm font-bold tracking-[0.4em] uppercase mb-4 flex items-center">
                   <MessageSquare className="w-4 h-4 mr-2" /> Voices of Coral
                 </h2>
-                <h3 className="text-5xl font-light tracking-tight mb-8">Work Experience Stories</h3>
+                <h3 className="text-3xl sm:text-4xl md:text-5xl font-light tracking-tight mb-8">Work Experience Stories</h3>
               </div>
 
               {/* Video Spotlight Card */}

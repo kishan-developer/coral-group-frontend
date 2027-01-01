@@ -276,22 +276,22 @@ export default function QueriesPage() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex items-center justify-between">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
         <div>
-          <h1 className="text-3xl font-bold">Queries Management</h1>
-          <p className="text-gray-400 mt-2">Manage and track all incoming queries</p>
+          <h1 className="text-2xl sm:text-3xl font-bold">Queries Management</h1>
+          <p className="text-gray-400 mt-1 sm:mt-2 text-sm">Manage and track all incoming queries</p>
         </div>
-        <div className="flex items-center gap-3">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-3">
           <button
             onClick={handleExportCSV}
-            className="flex items-center gap-2 bg-[#94cb3d] text-black px-4 py-2 rounded-lg font-semibold hover:bg-[#7ab532] transition-colors"
+            className="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-[#94cb3d] text-black px-4 py-2 rounded-lg font-semibold hover:bg-[#7ab532] transition-colors text-sm"
           >
             <Download className="w-4 h-4" />
             Export CSV
           </button>
           <button
             onClick={handleExportPDF}
-            className="flex items-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors"
+            className="flex-1 sm:flex-none flex items-center justify-center gap-2 bg-blue-600 text-white px-4 py-2 rounded-lg font-semibold hover:bg-blue-700 transition-colors text-sm"
           >
             <FileText className="w-4 h-4" />
             Export PDF
@@ -301,7 +301,7 @@ export default function QueriesPage() {
 
       {/* Filters */}
       <div className="bg-[#1a1a1a] rounded-xl p-4 border border-white/10">
-        <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
           <div className="relative">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 text-gray-500 w-4 h-4" />
             <input
@@ -351,7 +351,7 @@ export default function QueriesPage() {
       </div>
 
       {/* Stats */}
-      <div className="grid grid-cols-1 md:grid-cols-4 gap-4">
+      <div className="grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
         <div className="bg-[#1a1a1a] rounded-lg p-4 border border-white/10">
           <p className="text-gray-400 text-sm">Total Queries</p>
           <p className="text-2xl font-bold mt-1">{total}</p>
@@ -379,7 +379,7 @@ export default function QueriesPage() {
       {/* Table */}
       <div className="bg-[#1a1a1a] rounded-xl border border-white/10 overflow-hidden">
         <div className="overflow-x-auto">
-          <table className="w-full">
+          <table className="w-full min-w-[860px]">
             <thead className="bg-white/5">
               <tr>
                 <th className="px-6 py-4 text-left text-xs font-semibold text-gray-400 uppercase tracking-wider">

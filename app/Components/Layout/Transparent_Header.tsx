@@ -27,6 +27,7 @@ import {
     Shrink,
 } from "lucide-react";
 import ThemeToggle from "@/app/ThemeToggle";
+import SiteLogo from "@/app/Components/Shared/SiteLogo";
 
 
 type NavItem = {
@@ -111,7 +112,7 @@ export default function Transparent_Header() {
     };
 
     return (
-        <header id="header" className="bg-[#1e1e1e]/80 md:bg-[#1e1e1e]/60 md:h-40 opacity-100  fixed w-full h-20 py-5 md:py-0 top-0 z-[200] cursor-pointer">
+        <header id="header" className="bg-[#1e1e1e]/90 md:bg-[#1e1e1e]/75 backdrop-blur-md md:h-40 opacity-100 fixed w-full h-20 top-0 z-[200] flex flex-col justify-center">
 
             <div className="hidden header text-white h-10 w-full md:flex items-center justify-around text-sm px-4">
                 <div className="flex gap-4 mt-6">
@@ -133,22 +134,20 @@ export default function Transparent_Header() {
                 </div>
             </div>
 
-            <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8  flex">
-                <div className="flex items-center justify-between h-fit w-full  ">
+            <div className="max-w-7xl mx-auto px-3 sm:px-6 lg:px-8 w-full flex">
+                <div className="flex items-center justify-between h-fit w-full gap-2">
 
                     {/* Desktop Actions */}
-                    <div className="hidden md:flex items-center gap-2 text-white  cursor-pointer   w-[30%] ">
+                    <div className="hidden md:flex items-center gap-2 text-white cursor-pointer w-[30%]">
 
                     </div>
 
                     {/* Logo */}
-                    <Link href="/" className=" flex flex-1 items-center justify-center  ">
-                        <div className="p-2 flex items-center justify-center lg:w-[80%] w-full h-full ">
-                            <img
-                                // src="/Coral-Group-Logo.png"
-                                src="https://res.cloudinary.com/drmpv5vne/image/upload/v1790250564/Coral_4-02_jhwyfz.png"
+                    <Link href="/" className="flex flex-1 items-center justify-start md:justify-center min-w-0">
+                        <div className="p-1 sm:p-2 flex items-center justify-start md:justify-center lg:w-[80%] w-full h-full">
+                            <SiteLogo
                                 alt="logo"
-                                className="lg:w-[80%] md:w-[80%] w-[70%] h-auto  object-contain  "
+                                className="max-h-12 sm:max-h-14 md:max-h-16 w-auto max-w-[200px] sm:max-w-[260px] md:max-w-[320px] object-contain"
                             />
                         </div>
                     </Link>
@@ -202,12 +201,12 @@ export default function Transparent_Header() {
 
                                     {/* Desktop Submenu */}
                                     {item.submenu && (
-                                        <div className="invisible md:w-[fit] lg:w-[20vw] px-5  opacity-0 group-hover:visible group-hover:opacity-100 transition-all absolute left-0 mt-0 bg-[#1e1e1e] text-white  shadow-lg rounded-lg p-4 w-48 z-[200]">
+                                        <div className="invisible w-64 px-5 opacity-0 group-hover:visible group-hover:opacity-100 transition-all absolute left-0 mt-0 bg-[#1e1e1e] border border-white/10 text-white shadow-xl rounded-lg p-4 z-[200]">
                                             {item.submenu.map((sub, subIdx) => (
                                                 <Link
                                                     key={`${item.label}-${subIdx}`}
                                                     href={sub.href}
-                                                    className="block text-gray-300 hover:text-[#94cb3d] py-2"
+                                                    className="block text-gray-300 hover:text-[#94cb3d] py-2 text-sm"
                                                 >
                                                     {sub.label}
                                                 </Link>
@@ -232,64 +231,64 @@ export default function Transparent_Header() {
 
             {/* Mobile Menu */}
             {mobileMenuOpen && (
-                <div className="md:hidden bg-[#1e1e1e]/80 text-white w-full absolute left-0 top-full z-[150]">
+                <div className="md:hidden bg-[#1e1e1e]/95 backdrop-blur-md border-b border-white/10 text-white w-full absolute left-0 top-full z-[150] max-h-[calc(100vh-5rem)] overflow-y-auto">
                     <nav className="px-4 py-4">
 
                         {navItems.map((item, idx) => {
                             const Icon = item.icon;
 
                             return (
-                                <div key={item.label} className="mb-3 ">
-                                    <button
-                                        className="flex w-full items-center justify-between text-gray-300 hover:text-[#94cb3d] py-2 "
-                                        onClick={() =>
-                                            item.submenu ? toggleMobileSubmenu(idx) : setMobileMenuOpen(false)
-                                        }
-                                    >
-                                        <span className="flex items-center gap-3 hover:text-[#94cb3d]">
-                                            <Icon className="w-5 h-5" />
-                                            {item.label}
-                                        </span>
+                                <div key={item.label} className="mb-2 border-b border-white/5 pb-2 last:border-b-0">
+                                    {item.submenu ? (
+                                        <>
+                                            <button
+                                                type="button"
+                                                className="flex w-full items-center justify-between text-gray-200 hover:text-[#94cb3d] py-2.5"
+                                                onClick={() => toggleMobileSubmenu(idx)}
+                                            >
+                                                <span className="flex items-center gap-3">
+                                                    <Icon className="w-5 h-5 text-[#94cb3d]" />
+                                                    <span className="font-medium">{item.label}</span>
+                                                </span>
 
-                                        {item.submenu && (
-                                            <ChevronDown
-                                                className={`w-4 h-4 transition ${openSubmenu === idx ? "rotate-180" : ""
-                                                    }`}
-                                            />
-                                        )}
-                                    </button>
+                                                <ChevronDown
+                                                    className={`w-4 h-4 transition-transform ${openSubmenu === idx ? "rotate-180" : ""}`}
+                                                />
+                                            </button>
 
-                                    {/* Mobile Submenu */}
-                                    {item.submenu && openSubmenu === idx && (
-                                        <div className="pl-10 space-y-2 mt-2">
-                                            {item.submenu.map((sub, subIdx) => (
-                                                <Link
-                                                    key={`${item.label}-${subIdx}`}
-                                                    href={sub.href}
-                                                    className="block text-gray-500 py-1"
-                                                    onClick={() => setMobileMenuOpen(false)}
-                                                >
-                                                    {sub.label}
-                                                </Link>
-                                            ))}
-                                        </div>
-                                    )}
-
-                                    {/* Direct Links */}
-                                    {/* {!item.submenu && (
+                                            {openSubmenu === idx && (
+                                                <div className="pl-8 space-y-1.5 mt-1 pb-2">
+                                                    {item.submenu.map((sub, subIdx) => (
+                                                        <Link
+                                                            key={`${item.label}-${subIdx}`}
+                                                            href={sub.href}
+                                                            className="block text-gray-300 hover:text-[#94cb3d] py-1.5 text-sm"
+                                                            onClick={() => setMobileMenuOpen(false)}
+                                                        >
+                                                            {sub.label}
+                                                        </Link>
+                                                    ))}
+                                                </div>
+                                            )}
+                                        </>
+                                    ) : (
                                         <Link
                                             href={item.href || "#"}
-                                            className="block ml-10 text-gray-600"
+                                            className="flex w-full items-center gap-3 text-gray-200 hover:text-[#94cb3d] py-2.5 font-medium"
                                             onClick={() => setMobileMenuOpen(false)}
                                         >
-                                            Open
+                                            <Icon className="w-5 h-5 text-[#94cb3d]" />
+                                            <span>{item.label}</span>
                                         </Link>
-                                    )} */}
+                                    )}
                                 </div>
                             );
                         })}
 
-
+                        <div className="pt-3 mt-2 border-t border-white/10 text-xs text-gray-400 space-y-1">
+                            <p>Phone: (+91) 780-000-0097</p>
+                            <p>Email: info@coral-group.in</p>
+                        </div>
                     </nav>
                 </div>
             )}

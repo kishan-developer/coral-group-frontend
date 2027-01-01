@@ -92,19 +92,19 @@ export default function VerticalsLandingPage() {
         <div className="container mx-auto px-6">
           <div className="grid grid-cols-2 lg:grid-cols-4 gap-12 text-center">
             <div>
-              <h3 className="text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic italic">50+</h3>
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic">50+</h3>
               <p className="text-gray-500 uppercase tracking-widest text-[10px] font-black">Global Offices</p>
             </div>
             <div>
-              <h3 className="text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic italic">25+</h3>
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic">25+</h3>
               <p className="text-gray-500 uppercase tracking-widest text-[10px] font-black">Vertical Assets</p>
             </div>
             <div>
-              <h3 className="text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic italic">12k+</h3>
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic">12k+</h3>
               <p className="text-gray-500 uppercase tracking-widest text-[10px] font-black">Professionals</p>
             </div>
             <div>
-              <h3 className="text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic italic">15+</h3>
+              <h3 className="text-3xl sm:text-4xl md:text-5xl font-black text-[#94cb3d] mb-2 tracking-tighter uppercase italic">15+</h3>
               <p className="text-gray-500 uppercase tracking-widest text-[10px] font-black">Retail Spaces</p>
             </div>
           </div>
@@ -122,7 +122,7 @@ export default function VerticalsLandingPage() {
           <p className="max-w-2xl mx-auto text-xl text-gray-500 uppercase tracking-widest font-bold mb-16">
             Connecting industries, empowering communities, and shaping a sustainable future on a global scale.
           </p>
-          <button className="bg-white text-black px-16 py-8 rounded-full font-black text-2xl hover:bg-[#94cb3d] transition-all hover:scale-105 active:scale-95 shadow-2xl">
+          <button className="bg-white text-black px-8 py-4 sm:px-12 sm:py-6 md:px-16 md:py-8 rounded-full font-black text-lg sm:text-xl md:text-2xl hover:bg-[#94cb3d] transition-all hover:scale-105 active:scale-95 shadow-2xl">
             CONTACT GROUP HQ
           </button>
         </motion.div>

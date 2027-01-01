@@ -16,7 +16,7 @@ export default function GallerySec() {
   ];
 
   return (
-    <section className="py-16 px-20 bg-white">
+    <section className="py-12 md:py-16 px-4 sm:px-8 lg:px-20 bg-white">
       {/* Heading */}
       <h2 className="text-3xl font-bold text-gray-900 mb-10">
         Photo Gallery

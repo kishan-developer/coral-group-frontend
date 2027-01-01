@@ -129,7 +129,7 @@ const App = () => {
             <div className="text-[#94cb3d] font-bold">#BeyondTheBuild</div>
           </div>
 
-          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 h-[600px]">
+          <div className="grid grid-cols-1 md:grid-cols-4 gap-4 h-auto md:h-[600px]">
             <div className="md:col-span-2 overflow-hidden rounded-3xl relative group">
               <img src="https://images.unsplash.com/photo-1517245386807-bb43f82c33c4?auto=format&fit=crop&q=80&w=1000" className="w-full h-full object-cover grayscale group-hover:grayscale-0 transition-all duration-700" alt="Team Work" />
             </div>
@@ -162,7 +162,7 @@ const App = () => {
       {/* 5. Job Openings */}
       <section id="openings" className="py-24 container mx-auto px-6">
         <div className="text-center mb-16">
-          <h2 className="text-5xl font-black mb-6 uppercase italic">Current Openings</h2>
+          <h2 className="text-3xl sm:text-4xl md:text-5xl font-black mb-6 uppercase italic">Current Openings</h2>
           <div className="flex flex-wrap justify-center gap-3 mt-8">
             {departments.map(d => (
               <button

@@ -93,7 +93,7 @@ export default function HeroSlider() {
   };
 
   return (
-    <div className="relative w-full h-[100svh] overflow-hidden">
+    <div className="relative w-full min-h-[600px] h-[100svh] max-h-[1100px] overflow-hidden">
      
 
       {/* SLIDES */}
@@ -117,42 +117,42 @@ export default function HeroSlider() {
 
       {/* TEXT */}
       <div className="absolute z-40
-        bottom-16 sm:bottom-20 lg:bottom-24
+        bottom-10 sm:bottom-16 lg:bottom-24
         px-4 sm:px-8 lg:left-16
         w-full lg:w-[70%] max-w-3xl">
 
           
 
-          <p className="text-[#94cb3d] font-bold tracking-[0.3em] uppercase text-sm mb-2">Coral-Group</p>
+          <p className="text-[#94cb3d] font-bold tracking-[0.25em] sm:tracking-[0.3em] uppercase text-xs sm:text-sm mb-2">Coral-Group</p>
 
-        <h1 className="text-white text-xl sm:text-2xl md:text-2xl lg:text-3xl font-semibold tracking-wide mb-4 leading-tight">
+        <h1 className="text-white text-xl sm:text-2xl md:text-3xl lg:text-4xl font-semibold tracking-wide mb-3 sm:mb-4 leading-tight">
           {slides[current].title}
         </h1>
 
         <div className="flex">
           <p className="text-gray-200
-            text-sm sm:text-base md:text-lg max-w-xl">
+            text-xs sm:text-base md:text-lg max-w-xl">
             {slides[current].desc}
           </p>
         </div>
 
         {slides[current].pointer && (
           <ul className="text-gray-300
-            text-sm sm:text-base md:text-md max-w-xl">
+            text-xs sm:text-base md:text-md max-w-xl mt-2 space-y-1">
             {slides[current].pointer.map((pointer, index) => (
-              <li key={index} className="list-disc flex items-center gap-2"><Dot className="w-10 h-10" /> {pointer}</li>
+              <li key={index} className="flex items-center gap-1"><Dot className="w-6 h-6 sm:w-8 sm:h-8 flex-shrink-0 text-[#94cb3d]" /> <span>{pointer}</span></li>
             ))}
           </ul>
         )}
 
         {/* buttons */}
-        <div className="mt-10 flex flex-col sm:flex-row gap-4 justify-center">
-          <a href="/contact" className="flex items-center justify-center gap-2 bg-[#94cb3d] text-black px-3 py-3 text-sm font-medium hover:opacity-90 transition">
+        <div className="mt-6 sm:mt-10 flex flex-col sm:flex-row flex-wrap gap-3 sm:gap-4 justify-start">
+          <a href="/contact" className="w-full sm:w-auto flex items-center justify-center gap-2 bg-[#94cb3d] text-black px-4 py-2.5 sm:py-3 text-xs sm:text-sm font-medium hover:opacity-90 transition">
             Contact Coral Group <ArrowRight size={16} />
           </a>
           <button
             onClick={() => handleBrochureClick("coral-skyline", "Coral Skyline")}
-            className="px-3 py-3 text-sm font-medium border border-[#94cb3d]/50 text-[#94cb3d] hover:bg-[#94cb3d]/10 transition flex items-center gap-2"
+            className="w-full sm:w-auto justify-center px-4 py-2.5 sm:py-3 text-xs sm:text-sm font-medium border border-[#94cb3d]/50 text-[#94cb3d] hover:bg-[#94cb3d]/10 transition flex items-center gap-2"
           >
             <FileText size={16} /> Download Coral Skyline
           </button>

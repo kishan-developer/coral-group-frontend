@@ -431,7 +431,7 @@ export default function VerticalDetailClient({ vertical }: { vertical: Vertical 
                         <div className="grid grid-cols-1 lg:grid-cols-2 gap-20 items-center">
                             <div>
                                 <Globe2 className="w-16 h-16 text-[#94cb3d] mb-8" />
-                                <h2 className="text-5xl font-black mb-8 leading-none uppercase tracking-tighter italic">Global <br />Presence</h2>
+                                <h2 className="text-3xl sm:text-4xl md:text-5xl font-black mb-8 leading-none uppercase tracking-tighter italic">Global <br />Presence</h2>
                                 <div className="space-y-10">
                                     {vertical.locations.map((loc, idx) => (
                                         <div key={idx} className="flex gap-8 group">

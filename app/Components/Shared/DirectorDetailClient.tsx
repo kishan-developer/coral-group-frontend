@@ -99,7 +99,7 @@ export default function DirectorDetailClient({ director }: { director: Director 
         <div className="container mx-auto px-6 relative z-10">
           <div className="max-w-4xl">
             <span className="text-[#94cb3d] font-bold tracking-[0.5em] uppercase text-xs mb-8 block">Executive Leadership</span>
-            <h1 className="text-6xl md:text-[9rem] font-black mb-8 leading-[0.9] uppercase tracking-tighter">
+            <h1 className="text-4xl sm:text-6xl lg:text-8xl xl:text-[9rem] font-black mb-8 leading-[0.95] uppercase tracking-tighter break-words">
               {director.name.split(' ').map((word, i) => {
                  const isGreen = i >= director.name.split(' ').length - 1;
                  return <span key={i} className={isGreen ? "text-[#94cb3d] block" : "block"}>{word} </span>

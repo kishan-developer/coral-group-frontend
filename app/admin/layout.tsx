@@ -17,7 +17,8 @@ import {
   ChevronRight,
   PenTool,
   Maximize,
-  Minimize
+  Minimize,
+  Image as ImageIcon
 } from 'lucide-react';
 import { useAuth } from '@/context/AuthContext';
 import ProtectedRoute from '@/components/ProtectedRoute';
@@ -46,6 +47,7 @@ const AdminLayout = ({ children }: { children: React.ReactNode }) => {
     { name: 'Queries', href: '/admin/queries', icon: FileText },
     { name: 'Brochures', href: '/admin/brochures', icon: Download },
     { name: 'Blog Posts', href: '/admin/blog-posts', icon: PenTool },
+    { name: 'Site Logo', href: '/admin/logo', icon: ImageIcon },
     { name: 'Users', href: '/admin/users', icon: Users },
     { name: 'Analytics', href: '/admin/analytics', icon: TrendingUp },
     { name: 'Notifications', href: '/admin/notifications', icon: Bell },
@@ -157,10 +159,11 @@ const AdminLayout = ({ children }: { children: React.ReactNode }) => {
       <div className={`transition-all duration-300 ${sidebarCollapsed ? 'lg:pl-20' : 'lg:pl-64'}`}>
         {/* Top header */}
         <header className="sticky top-0 z-30 bg-[#0f0f0f]/80 backdrop-blur-xl border-b border-white/10">
-          <div className="flex items-center justify-end px-6 py-4">
+          <div className="flex items-center justify-between lg:justify-end px-4 sm:px-6 py-4">
             <button
               onClick={() => setSidebarOpen(true)}
-              className="lg:hidden text-gray-400 hover:text-white"
+              className="lg:hidden text-gray-400 hover:text-white p-1"
+              aria-label="Open menu"
             >
               <Menu className="w-6 h-6" />
             </button>
@@ -184,11 +187,11 @@ const AdminLayout = ({ children }: { children: React.ReactNode }) => {
         </header>
 
         {/* Page content */}
-        <main className="p-6">{children}</main>
+        <main className="p-3 sm:p-6 max-w-[1920px] mx-auto w-full">{children}</main>
 
         {/* Footer */}
-        <footer className="border-t border-white/10 py-4 px-6">
-          <div className="flex items-center justify-between text-sm text-gray-400">
+        <footer className="border-t border-white/10 py-4 px-4 sm:px-6">
+          <div className="flex flex-col sm:flex-row items-center justify-between gap-2 text-xs sm:text-sm text-gray-400 text-center sm:text-left max-w-[1920px] mx-auto">
             <span>© {new Date().getFullYear()} Coral Group. All rights reserved.</span>
             <a 
               href="https://www.linkedin.com/in/kishan-kumar-ray-372972234/" 

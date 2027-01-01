@@ -83,8 +83,10 @@ export default function NewBlogPostPage() {
   const updateBlock = (id: string, data: any) => {
     setContentBlocks(contentBlocks.map(block => {
       if (block.id === id) {
-        // If updating content, ensure it's a string and not an object
-        if (data.content !== undefined) {
+        if (typeof data === 'string') {
+          return { ...block, content: data };
+        }
+        if (data?.content !== undefined) {
           return { ...block, content: String(data.content) };
         }
         return { ...block, ...data };
@@ -219,8 +221,8 @@ export default function NewBlogPostPage() {
   return (
     <div className="space-y-6">
       {/* Header */}
-      <div className="flex items-center justify-between">
-        <div className="flex items-center gap-4">
+      <div className="flex flex-col sm:flex-row sm:items-center justify-between gap-4">
+        <div className="flex items-center gap-3 sm:gap-4">
           <button
             onClick={() => router.back()}
             className="p-2 hover:bg-white/10 rounded-lg transition-colors"
@@ -228,15 +230,15 @@ export default function NewBlogPostPage() {
             <ArrowLeft className="w-5 h-5" />
           </button>
           <div>
-            <h1 className="text-3xl font-bold">Create New Blog Post</h1>
-            <p className="text-gray-400 mt-1">Write and publish your content</p>
+            <h1 className="text-2xl sm:text-3xl font-bold">Create New Blog Post</h1>
+            <p className="text-gray-400 mt-1 text-sm">Write and publish your content</p>
           </div>
         </div>
         <button
           type="submit"
           onClick={handleSubmit}
           disabled={loading}
-          className="flex items-center gap-2 px-6 py-2 bg-[#94cb3d] text-black rounded-lg font-semibold hover:bg-[#7ab32d] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
+          className="w-full sm:w-auto flex items-center justify-center gap-2 px-6 py-2 bg-[#94cb3d] text-black rounded-lg font-semibold hover:bg-[#7ab32d] transition-colors disabled:opacity-50 disabled:cursor-not-allowed"
         >
           <Save className="w-5 h-5" />
           {loading ? 'Saving...' : 'Publish Post'}

@@ -2,6 +2,7 @@
 
 import React, { useState, useRef, useEffect } from 'react';
 import { GripVertical, Trash2, ChevronUp, ChevronDown, Bold, Italic, List, ListOrdered, Heading1, Heading2, Quote, Link as LinkIcon, Pilcrow } from 'lucide-react';
+import BlogContentRenderer from '@/components/BlogContentRenderer';
 
 interface ContentBlockProps {
   id: string;
@@ -218,8 +219,8 @@ export default function ContentBlock({
       </div>
 
       {showPreview ? (
-        <div className="bg-[#0f0f0f] rounded-b-lg p-4 border border-white/10 border-t-0 min-h-[100px] text-white prose prose-invert max-w-none">
-          <div dangerouslySetInnerHTML={{ __html: localContent || '<p class="text-gray-500">Preview will appear here...</p>' }} />
+        <div className="bg-[#0a0a0a] rounded-b-lg p-6 border border-white/10 border-t-0 min-h-[150px] text-white">
+          <BlogContentRenderer content={localContent} />
         </div>
       ) : (
         <textarea
@@ -227,7 +228,7 @@ export default function ContentBlock({
           id={`content-${id}`}
           value={localContent}
           onChange={handleChange}
-          placeholder="Write your content here... You can use HTML tags for formatting"
+          placeholder="Write your content here... Supports plain text with line breaks, Markdown (# Heading, **bold**, - bullets, 1. numbered), or HTML tags"
           className="w-full px-4 py-3 bg-[#0f0f0f] border border-white/10 rounded-b-lg focus:outline-none focus:border-[#94cb3d] text-white min-h-[150px] resize-y font-mono text-sm"
         />
       )}

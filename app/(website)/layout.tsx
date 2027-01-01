@@ -3,6 +3,7 @@ import { Geist, Geist_Mono, Montserrat } from "next/font/google";
 import Header from "../Components/Layout/Header";
 import Footer from "../Components/Layout/Footer";
 import Transparent_Header from "../Components/Layout/Transparent_Header";
+import SiteLogo from "../Components/Shared/SiteLogo";
 import { ThemeProvider } from "next-themes";
 import BookNowButton from "../Components/Layout/Model/BookNowButton";
 import { ArrowUp01, ArrowUpNarrowWide, ArrowUpNarrowWideIcon, Facebook, Instagram, Linkedin, LocationEdit, Twitter, Youtube, Phone } from "lucide-react";
@@ -47,16 +48,12 @@ export default function WebsiteLayout({
         {children}
 
         {/* FOOTER */}
-        <footer className="bg-[#1e1e1e] py-15 border-t border-[#94cb3d]">
-          <div className="container mx-auto px-6 grid grid-cols-1 md:grid-cols-4 gap-12">
+        <footer className="bg-[#1e1e1e] py-12 md:py-16 border-t border-[#94cb3d]">
+          <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-8 lg:gap-12">
             <div>
-              <img
-                // src="/Coral-Group-Logo.png"
-                src="https://res.cloudinary.com/drmpv5vne/image/upload/v1790250564/Coral_4-02_jhwyfz.png"
-                width={300}
-                height={100}
+              <SiteLogo
                 alt="logo"
-                className=""
+                className="w-[300px] max-w-full h-auto object-contain"
               />
               <p className="text-white mt-5">
                 The Coral Group’s journey is a remarkable testament to vision, resilience, and an unwavering commitment to excellence. Established in 1860.
@@ -192,10 +189,10 @@ export default function WebsiteLayout({
             </div>
           </div>
 
-          <div className="text-start text-gray-600 mt-12 pt-6 border-t border-gray-800 flex items-center justify-between lg:px-30 px-10 ">
+          <div className="max-w-7xl mx-auto text-center sm:text-start text-gray-600 mt-10 pt-6 border-t border-gray-800 flex flex-col sm:flex-row items-center justify-between gap-4 px-4 sm:px-6 lg:px-8">
             <Link href={"https://www.linkedin.com/in/kishan-kumar-ray-372972234/"} target="_blank">
 
-              <p className="hover:text-[#94cb3d] transition-colors  w-full text-center text-white">
+              <p className="hover:text-[#94cb3d] transition-colors w-full text-center sm:text-left text-white text-xs sm:text-sm">
                 © {new Date().getFullYear()} Coral Group. Developed By Kishan [ Full Stack Developer ]
               </p>
             </Link>
@@ -210,32 +207,30 @@ export default function WebsiteLayout({
           </div>
         </footer>
 
-        <div className="fixed flex flex-col gap-4 bottom-0 right-0 z-50">
+        <div className="fixed flex flex-col items-center gap-3 bottom-4 right-3 sm:bottom-6 sm:right-6 z-50">
           <a href="https://wa.me/917800000097" target="_blank" rel="noopener noreferrer" title="Chat on WhatsApp">
-            <button className="fixed bottom-[25vh] right-[4vw] z-120 hover:scale-110 transition-transform duration-300">
+            <button className="w-11 h-11 sm:w-[50px] sm:h-[50px] flex items-center justify-center hover:scale-110 transition-transform duration-300">
               <img
-                // src="/Coral-Group-Logo.png"
                 src="/whatsapp.png"
                 width={50}
                 height={50}
-                alt="logo"
-                className=""
+                alt="WhatsApp"
+                className="w-full h-full object-contain"
               />
             </button>
           </a>
 
           <a href="tel:+917800000097" title="Call Us: 780-000-0097">
-            <button className="fixed bottom-[18vh] right-[4vw] z-120 w-[50px] h-[50px] rounded-full bg-[#94cb3d] text-black flex items-center justify-center shadow-lg hover:scale-110 hover:bg-[#7ab532] transition-all duration-300">
-              <Phone size={24} className="fill-black text-black" />
+            <button className="w-11 h-11 sm:w-[50px] sm:h-[50px] rounded-full bg-[#94cb3d] text-black flex items-center justify-center shadow-lg hover:scale-110 hover:bg-[#7ab532] transition-all duration-300">
+              <Phone size={20} className="fill-black text-black sm:w-6 sm:h-6" />
             </button>
           </a>
 
           <Link href="#header" title="Back to Top">
-            <button className="fixed bottom-[11vh] right-[4vw] z-120 w-[50px] h-[50px] rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-[#94cb3d] hover:text-black transition-all duration-300">
-              <ArrowUpNarrowWideIcon size={24} />
+            <button className="w-11 h-11 sm:w-[50px] sm:h-[50px] rounded-full bg-black/60 backdrop-blur-md border border-white/20 text-white flex items-center justify-center hover:bg-[#94cb3d] hover:text-black transition-all duration-300">
+              <ArrowUpNarrowWideIcon size={20} className="sm:w-6 sm:h-6" />
             </button>
           </Link>
-
         </div>
       </body>
     </html >

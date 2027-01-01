@@ -67,19 +67,19 @@ export default function BlogPage() {
   }
 
   return (
-    <div className="min-h-screen bg-[#0a0a0a] py-50">
+    <div className="min-h-screen bg-[#0a0a0a] pt-28 pb-16 md:pt-48 md:pb-24">
       <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
         {/* Header */}
-        <div className="text-center mb-16">
-          <h1 className="text-5xl font-bold text-white mb-4">Our Blog</h1>
-          <p className="text-gray-400 text-lg max-w-2xl mx-auto">
+        <div className="text-center mb-10 md:mb-16">
+          <h1 className="text-3xl sm:text-4xl md:text-5xl font-bold text-white mb-4">Our Blog</h1>
+          <p className="text-gray-400 text-sm sm:text-base md:text-lg max-w-2xl mx-auto">
             Stay updated with the latest news, insights, and stories from Coral Group
           </p>
         </div>
 
         {/* Search and Filter */}
-        <div className="mb-12 flex flex-col sm:flex-row gap-4 items-center justify-between">
-          <div className="relative flex-1 max-w-md">
+        <div className="mb-10 md:mb-12 flex flex-col sm:flex-row gap-4 items-stretch sm:items-center justify-between">
+          <div className="relative w-full sm:flex-1 sm:max-w-md">
             <Search className="absolute left-3 top-1/2 -translate-y-1/2 w-5 h-5 text-gray-400" />
             <input
               type="text"

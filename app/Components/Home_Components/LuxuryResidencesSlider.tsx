@@ -90,7 +90,7 @@ export default function LuxuryResidencesSlider() {
                     : ""
                 }`}
               >
-                <div className="w-[420px] p-5 bg-white">
+                <div className="w-[290px] sm:w-[360px] md:w-[420px] p-4 sm:p-5 bg-white">
                   <div className="relative overflow-hidden ">
                     <img
                       src={slide.image}

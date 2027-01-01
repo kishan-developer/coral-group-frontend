@@ -28,7 +28,7 @@ export default function Vision() {
         whileInView={{ opacity: 1, x: 0 }}
         transition={{ duration: 0.8 }}
         viewport={{ once: true }}
-        className="w-full md:w-[50%] h-[100vh] bg-[#1e1e1e] text-white flex flex-col items-center px-20 justify-center md:items-start gap-5"
+        className="w-full md:w-[50%] min-h-[60vh] md:h-[100vh] bg-[#1e1e1e] text-white flex flex-col items-center px-6 sm:px-12 lg:px-20 py-12 justify-center md:items-start gap-5"
       >
         <h2 className="text-4xl md:text-5xl font-bold leading-snug">
           A Vision of Modern Comfort and Style.
